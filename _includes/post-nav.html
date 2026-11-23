@@ -1,0 +1,58 @@
+{% assign lang_code = page.lang | default: 'fr' %}
+{% assign same_lang_posts = site.posts | where: "lang", lang_code %}
+
+{% comment %} Récupère la dernière catégorie de l'article actuel (ex: mise-a-jour, update, info, beta...) {% endcomment %}
+{% assign target_category = page.categories | last %}
+
+{% assign label_no_newer = 'Aucun article plus récent' %}
+{% assign label_no_older = 'Aucun article plus ancien' %}
+{% if lang_code == 'en' %}
+  {% assign label_no_newer = 'No newer post' %}
+  {% assign label_no_older = 'No older post' %}
+{% endif %}
+
+{% assign prev_post = nil %}
+{% assign next_post = nil %}
+{% assign found_current = false %}
+{% assign newer_candidate = nil %}
+
+{% for post in same_lang_posts %}
+  {% if post.categories contains target_category %}
+    {% if post.url == page.url %}
+      {% assign next_post = newer_candidate %}
+      {% assign found_current = true %}
+    {% elsif found_current and prev_post == nil %}
+      {% assign prev_post = post %}
+    {% endif %}
+    {% assign newer_candidate = post %}
+  {% endif %}
+{% endfor %}
+
+<nav aria-label="Navigation entre les articles" class="post-nav">
+  {% comment %} Gauche : article plus ancien (ex: Mise à jour 4.37) {% endcomment %}
+  <div class="post-nav-item">
+    {% if prev_post %}
+      <a href="{{ prev_post.url | relative_url }}" class="post-nav-btn">{{ prev_post.title }}</a>
+    {% else %}
+      <span class="post-nav-disabled">{{ label_no_older }}</span>
+    {% endif %}
+  </div>
+
+  <span class="post-nav-separator">/</span>
+
+  {% comment %} Centre : article actuel (ex: Mise à jour 4.38) {% endcomment %}
+  <div class="post-nav-item post-nav-current">
+    <span>{{ page.title }}</span>
+  </div>
+
+  <span class="post-nav-separator">/</span>
+
+  {% comment %} Droite : article plus récent (ex: Mise à jour 4.39) {% endcomment %}
+  <div class="post-nav-item">
+    {% if next_post %}
+      <a href="{{ next_post.url | relative_url }}" class="post-nav-btn">{{ next_post.title }}</a>
+    {% else %}
+      <span class="post-nav-disabled">{{ label_no_newer }}</span>
+    {% endif %}
+  </div>
+</nav>

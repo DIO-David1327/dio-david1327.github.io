@@ -1,0 +1,55 @@
+---
+lang: en
+layout: page
+permalink: /en/about/
+role: About
+title: "About"
+description: ""
+cover_image: ""
+published: true
+comments: false
+---
+
+<!-- Banner -->
+<section id="banner" class="style3">
+    <div class="inner">
+        <span class="image">
+            <img src="/img/site/pic07.jpg" alt="" />
+        </span>
+        <header class="major">
+            <h1>{{ page.title }}</h1>
+        </header>
+        <div class="content">
+            <p>{{ page.description }}</p>
+        </div>
+    </div>
+</section>
+
+<!-- Main -->
+<div id="main">
+    <section id="one" class="tiles">
+        {% assign filtered_pages = site.pages | where: "lang", page.lang | where: "sous-role", "about" | where_exp: "item", "item.published != false" %}
+        
+        {% for post in filtered_pages %}
+            {% comment %} Attribution automatique d'une image de fond (pic01 à pic06) en boucle {% endcomment %}
+            {% assign img_index = forloop.index0 | modulo: 6 | plus: 1 %}
+            <article>
+                <span class="image">
+                    {% if post.cover_image and post.cover_image != "" %}
+                        <img src="{{ post.cover_image | relative_url }}" alt="{{ post.title }}" />
+                    {% else %}
+                        <img src="{{ '/img/site/pic0' | append: img_index | append: '.jpg' | relative_url }}" alt="{{ post.title }}" />
+                    {% endif %}
+                </span>
+                <header class="major">
+                    <h3><a href="{{ post.url | relative_url }}" class="link">{{ post.title }}</a></h3>
+                    {% if post.description and post.description != "" %}
+                        <p>{{ post.description }}</p>
+                    {% else %}
+                        <p>{{ post.role }}</p>
+                    {% endif %}
+                </header>
+            </article>
+        {% endfor %}
+    </section>
+</div>

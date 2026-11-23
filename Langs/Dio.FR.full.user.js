@@ -128,6 +128,7 @@ DIO_LANG.fr = {
         Saw: ["Sauvegarde des remparts", "Permet de sauvegarder les troupes dans les remparts"],
         Att: ["Alarme d'attaque", "Recevez des avertissements instantanés lorsque vous êtes attaqué, renforçant votre sécurité"],
         Com: ["Coloration des messages", "Applique une couleur aux messages selon leur origine (alliance, ennemi, pacte)."],
+        Wei: ["Masquer la fenêtre de fin de monde", "En cochant l'option vous ne verrez plus la fenêtre de fin de monde"],
 
         err: ["Envoyer des rapports de bogues automatiquement", "Si vous activez cette option, vous pouvez aider à identifier les bugs."],
     },

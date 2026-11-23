@@ -127,6 +127,7 @@ DIO_LANG.en = {
         Saw: ["Wall Backup", "Allows for the backup of troops in the walls, ensuring enhanced protection"],
         Att: ["Attack Alarm", "Receive instant warnings when under attack, reinforcing your security"],
         Com: ["Message coloring", "Applies a color to messages based on their origin (alliance, enemy, pact)."],
+        Wei: ["Hide World End Window", "By checking the option you will no longer see the world end window"],
 
         Comp_GRCT: "The following functions are not compatible with GRCT",
         Non_compatible: "Not compatible, enable in the settings of ",

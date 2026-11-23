@@ -1,0 +1,44 @@
+{% unless page.url == '/' or page.url == '/fr/' or page.url == '/en/' or page.url == '/fr/index.html' or page.url == '/en/index.html' %}
+  {% assign crumbs = page.url | split: '/' %}
+  {% assign crumb_path = '' %}
+
+  <nav aria-label="Fil d'Ariane" class="breadcrumb">
+    {% for crumb in crumbs %}
+      {% if crumb != '' %}
+        {% assign crumb_path = crumb_path | append: '/' | append: crumb %}
+        {% assign url_with_slash = crumb_path | append: '/' %}
+
+        {% assign matched_page = site.pages | where: "url", url_with_slash | first %}
+        {% unless matched_page %}
+          {% assign matched_page = site.pages | where: "url", crumb_path | first %}
+        {% endunless %}
+
+        {% if forloop.index == 2 %}
+          {% assign home_label = 'Accueil' %}
+          {% if crumb == 'en' %}{% assign home_label = 'Home' %}{% endif %}
+
+          {% if forloop.last %}
+            <span class="current">{{ home_label }}</span>
+          {% else %}
+            <a href="{{ matched_page.url | default: url_with_slash | relative_url }}">{{ home_label }}</a>
+          {% endif %}
+
+        {% else %}
+          <span class="separator">/</span>
+
+          {% if forloop.last %}
+            <span class="current">{{ page.title | default: crumb | replace: '-', ' ' }}</span>
+          {% else %}
+            {% assign label = matched_page.title | default: crumb | replace: '-', ' ' %}
+            {% if matched_page %}
+              <a href="{{ matched_page.url | relative_url }}">{{ label }}</a>
+            {% else %}
+              <span>{{ label }}</span>
+            {% endif %}
+          {% endif %}
+        {% endif %}
+
+      {% endif %}
+    {% endfor %}
+  </nav>
+{% endunless %}

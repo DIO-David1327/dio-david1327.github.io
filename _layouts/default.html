@@ -1,28 +1,32 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: "en" }}">
+<html lang="{{ page.lang | default: site.lang | default: " en" }}">
 
-  {%- include head.html -%}
+{%- include head.html -%}
 
-  <body class="is-preload">
+<body class="is-preload">
 
-    {%- include header.html -%}
+  {%- include header.html -%}
 
-    <main class="page-content" aria-label="Content">
-      <div id="wrapper">
-        {{ content }}
+  <main class="page-content" aria-label="Content">
+    <div id="wrapper">
+      {{ content }}
 
-        {%- include footer.html -%}
-    
-      </div>
-    </main>
+      {% unless page.url == '/' %}
+      {% include breadcrumb.html %}
+      {% endunless %}
 
-	<!-- Scripts -->
-	<script src="/assets/js/jquery.scrolly.min.js"></script>
-	<script src="/assets/js/jquery.scrollex.min.js"></script>
-	<script src="/assets/js/browser.min.js"></script>
-	<script src="/assets/js/breakpoints.min.js"></script>
-	<script src="/assets/js/util.js"></script>
-	<script src="/assets/js/main.js"></script>
-  </body>
+      {%- include footer.html -%}
+
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script src="/assets/js/jquery.scrolly.min.js"></script>
+  <script src="/assets/js/jquery.scrollex.min.js"></script>
+  <script src="/assets/js/browser.min.js"></script>
+  <script src="/assets/js/breakpoints.min.js"></script>
+  <script src="/assets/js/util.js"></script>
+  <script src="/assets/js/main.js"></script>
+</body>
 
 </html>

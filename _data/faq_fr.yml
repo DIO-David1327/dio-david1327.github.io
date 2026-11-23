@@ -1,0 +1,95 @@
+- id: Q1
+  question: "Q1: Comment l'installer ?"
+  answer: |
+    Le navigateur a besoin de **Tampermonkey** pour prendre en charge le script.<br>
+    Si vous l'avez déjà installé, vous devriez voir l'icône
+    <img src="/img/site/icon-tampermonkey.png" alt="icône tampermonkey" style="height: 18px; vertical-align: middle;" />
+    dans le coin supérieur droit de la fenêtre de votre navigateur.<br>
+    
+    S'il n'est pas encore installé, suivez l'étape 1. S'il est déjà installé, passez directement à l'étape 2.
+
+    ***1) Installation de Tampermonkey***<br>
+    Cliquez sur l'icône de votre navigateur ci-dessous :<br>
+    <a href="https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?" class="image" target="_blank" style="margin-right: 8px;"><img alt="Google Chrome" src="/img/logo/chrome-logo.png" title="Google Chrome" /></a>
+    <a href="https://addons.mozilla.org/firefox/addon/tampermonkey/" class="image" target="_blank" style="margin-right: 8px;"><img alt="Mozilla Firefox" src="/img/logo/firefox-logo.png" title="Mozilla Firefox" /></a>
+    <a href="https://www.microsoft.com/store/apps/9NBLGGH5162S" class="image" target="_blank" style="margin-right: 8px;"><img alt="Microsoft Edge" src="/img/logo/microsoft-edge-logo.png" title="Edge" /></a>
+    <a href="https://addons.opera.com/extensions/details/tampermonkey-beta/" class="image" target="_blank" style="margin-right: 8px;"><img alt="Opera" src="/img/logo/opera-logo.png" title="Opera" /></a>
+    <a href="https://www.tampermonkey.net/?browser=safari" class="image" target="_blank"><img alt="Safari" src="/img/logo/safari-logo.png" title="Safari" /></a><br>
+    Cliquez sur **Ajouter à Chrome / Firefox** (ou **Obtenir**).<br>
+    Si vous ne voyez pas l'icône Tampermonkey
+    <img src="/img/site/icon-tampermonkey.png" alt="icône tampermonkey" style="height: 18px; vertical-align: middle;" />
+    dans le coin supérieur droit, redémarrez votre navigateur.
+
+    ***2) Installation de DIO-TOOLS-David1327***<br>
+    Cliquez sur ce lien : <a href="/DIO-TOOLS-David1327/code.user.js" target="_blank">DIO-TOOLS-David1327</a> pour installer le script dans Tampermonkey, puis cliquez sur **Installer**.<br>
+    Ouvrez ou actualisez ensuite le site de **Grepolis**.<br>
+    Pour vérifier que le script est actif, vous devriez voir le chiffre **« 1 »** sur fond rouge à côté de l'icône Tampermonkey.<br>
+    Dans la barre latérale droite de la page principale du jeu, vous devriez également voir l'icône de la méduse :
+    <img src="/img/logo/bouton-dio-parametres.png" alt="icône méduse" style="height: 22px; vertical-align: middle;" />
+
+- id: Q2
+  question: 'Q2: Activer le "Mode développeur"'
+  answer: |
+    Il est nécessaire d'activer le **Mode développeur** dans les extensions de votre navigateur. Suivez notre tutoriel :
+
+    <div style="margin: 10px 0;">
+      <iframe src="https://www.youtube.com/embed/00y08L8Mh6I" title="Tutoriel activer le mode développeur" frameborder="0" allowfullscreen style="width: 100%; aspect-ratio: 16 / 9; height: auto; border-radius: 8px;"></iframe>
+    </div>
+
+    Voici à quoi cela ressemble en image :
+
+    1. Ouvrez les paramètres des extensions de votre navigateur en cliquant sur l'icône des extensions, puis sélectionnez **Gérer les extensions**.
+
+       ![Paramètres extension navigateur](/img/faq/fr/manage_extension.png)
+
+    2. Activez le **Mode développeur**, puis cliquez sur **Mettre à jour**. N'hésitez pas à redémarrer le navigateur.
+
+       ![Mode développeur](/img/faq/fr/Mode-developpeur.png)
+
+- id: Q3
+  question: "Q3: Permission d'exécuter des userscripts"
+  answer: |
+    Pour les utilisateurs de l'extension Tampermonkey (version 5.3+) sur un navigateur basé sur Chromium/Chrome, il est nécessaire d'activer soit le commutateur **« Autoriser les Userscripts »** (dans les paramètres de l'extension), soit le **Mode développeur**.
+
+    **Pourquoi une permission pour exécuter des userscripts est-elle nécessaire ?**<br>
+    Une autorisation supplémentaire est demandée en raison du processus de sécurité en deux étapes pour les userscripts : la permission `userScripts` et l'activation du commutateur ou du Mode développeur. La permission `userScripts` seule ne déclenche pas d'avertissement lors de l'installation, ce qui permet aux utilisateurs de garder le contrôle sur l'exécution des scripts.
+
+    1. Faites un clic droit sur l'icône **Tampermonkey** **(1)**, puis sélectionnez **Gérer l'extension** **(2)**.
+
+       ![Paramètres Tampermonkey](/img/faq/fr/manage_extension_Tampermonkey.png)
+
+    2. Recherchez et activez le commutateur **« Autoriser les Userscripts »**.
+
+       ![Activer les scripts](/img/faq/fr/userscripts_toggle.png)
+
+- id: Q4
+  question: "Q4: Comment activer/désactiver"
+  answer: |
+    **Pour désactiver le script :**<br>
+    Cliquez sur l'icône
+    <img src="/img/site/icon-tampermonkey.png" alt="icône tampermonkey" style="height: 18px; vertical-align: middle;" />
+    de **Tampermonkey**, repérez le script dans la liste, puis cliquez sur le cercle vert pour qu'il devienne rouge (le script est alors désactivé).<br>
+    Après avoir actualisé Grepolis, le compteur Tampermonkey reste visible, mais l'icône de la méduse n'apparaît plus.
+
+    **Pour activer le script :**<br>
+    Cliquez sur l'icône
+    <img src="/img/site/icon-tampermonkey.png" alt="icône tampermonkey" style="height: 18px; vertical-align: middle;" />
+    de **Tampermonkey**, repérez le script dans la liste, puis cliquez sur le cercle rouge pour qu'il devienne vert (le script est alors activé).<br>
+    Après avoir actualisé Grepolis, le compteur Tampermonkey et l'icône de la méduse sont de nouveau présents.
+
+    ![Activer ou désactiver le script](/img/site/How to turn on_off.png)
+
+#- id: Q5
+#  question: "Q2: Mode développeur"
+#  # Le filtre | markdownify permettra de parser le texte, les images et les liens
+#  answer: |
+
+#- id: Q6
+#  question: "Q2: Mode développeur"
+#  # Le filtre | markdownify permettra de parser le texte, les images et les liens
+#  answer: |
+
+#- id: Q7
+#  question: "Q2: Mode développeur"
+#  # Le filtre | markdownify permettra de parser le texte, les images et les liens
+#  answer: |

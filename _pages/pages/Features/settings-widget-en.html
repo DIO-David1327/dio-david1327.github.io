@@ -1,0 +1,634 @@
+---
+layout: null
+permalink: /en/settings-widget.html
+---
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <style>
+
+    </style>
+    <link rel="stylesheet"
+        href="https://zz2.grepolis.com/cache/css/merged/game_3.css?8aca6203599f0126a702d8ecd819374c102afe96">
+    <link rel="stylesheet"
+        href="https://zz2.grepolis.com/cache/css/merged/game_4.css?8aca6203599f0126a702d8ecd819374c102afe96">
+    <link rel="stylesheet"
+        href="https://zz2.grepolis.com/cache/css/merged/game_5.css?8aca6203599f0126a702d8ecd819374c102afe96"
+        type="text/css">
+
+</head>
+
+<body>
+    <script>
+        const TownIcons = {
+            types: {
+                // Automatic Icons
+                lo: 0,
+                ld: 3,
+                so: 6,
+                sd: 7,
+                fo: 10,
+                fd: 9,
+                bu: 14,
+                po: 22,
+                no: 12,
+
+                // Manual Icons
+                fa: 20,
+                re: 15,
+                di: 2,
+                sh: 1,
+                lu: 13,
+                dp: 11,
+                ha: 15,
+                si: 18,
+                ra: 17,
+                ch: 19,
+                ti: 23,
+                un: 5,
+                wd: 16,
+                wo: 24,
+                bo: 13,
+                gr: 21,
+                st: 17,
+                is: 26,
+                he: 4,
+                ko: 8,
+                O1: 58,
+                O2: 59,
+                O3: 60,
+                O4: 61,
+                O5: 62,
+                O6: 63,
+                OO: 25,
+
+                SL: 26,
+                CB: 27,
+                SW: 28,
+                CE: 29,
+                CY: 30,
+                DS: 31,
+                FS: 32,
+                BI: 33,
+                TR: 34,
+                GF: 35,
+                MN: 36,
+                MD: 37,
+                EY: 38,
+                HP: 39,
+                HD: 40,
+                CT: 41,
+                PG: 42,
+                RE: 43,
+                HO: 44,
+                CA: 45,
+                ee: 46,
+                SK: 47,
+                BS: 48,
+                MT: 49,
+                CL: 50,
+                SE: 51,
+                ST: 52,
+                LD: 53,
+                SR: 54,
+                BT: 55,
+                BE: 56,
+                Bo: 57,
+
+                a1: 64,
+                a2: 65,
+                a3: 66,
+                a4: 67,
+                a5: 68,
+                a6: 69,
+                a7: 70,
+                a8: 71,
+            }
+        };
+
+        // Génération du CSS
+        const style = document.createElement('style');
+
+        style.id = 'dio-town-icons';
+
+        style.textContent = Object.entries(TownIcons.types)
+            .map(([name, value]) =>
+                `.townicon_${name} {
+            background: url(/img/dio/btn/town-icons.png) ${value * -25}px -26px repeat;
+            float: left;
+        }`
+            )
+            .join('\n');
+
+        document.head.appendChild(style);
+    </script>
+    <style>
+        .dio_icon_small {
+            position: relative;
+            right: -2px;
+            height: 20px;
+            width: 25px;
+        }
+
+        div.gpwindow_content {
+            top: 0px;
+            bottom: 0px;
+        }
+
+        #dio_settings .game_header {
+            margin: -5px -10px 15px -10px;
+        }
+
+        #dio_version_info .version_icon {
+            background: url(https://dio-david1327.github.io/img/dio/logo/dio-sprite-5.png) -50px -50px no-repeat;
+            width: 25px;
+            height: 25px;
+            float: left;
+            z-index: 5;
+        }
+
+        #dio_version_info .version_text {
+            line-height: 2;
+            margin: 0px 6px 0px 6px;
+            float: left;
+        }
+
+        .don {
+            height: 26px;
+            display: block;
+            background: url(/img/dio/btn/donate-btn.png) 0 0 no-repeat;
+            position: relative;
+            z-index: -1;
+        }
+
+        .don.dio-left {
+            background-position: left 0px;
+        }
+
+        .don.dio-right {
+            background-position: right -54px;
+        }
+
+        .don.dio-middle {
+            color: #33268a;
+            padding: 0 4px;
+            margin: 0 12px;
+            background-position: 0 -27px;
+            background-repeat: repeat-x;
+            line-height: 25px;
+            min-width: 10px;
+            cursor: pointer;
+            font-style: italic;
+            font-size: 14px;
+        }
+
+        #link_bug_report {
+            width: 95px;
+            top: 58px;
+            left: 460px;
+            z-index: 1;
+        }
+
+        #dio_bg_david1327 {
+            background: url(/img/dio/logo/dio-sprite-5.png);
+            background-position: -211px -300px;
+            height: 20px;
+            width: 412px;
+            right: -195px;
+            top: 280px;
+            position: absolute;
+            transform: rotate(90deg);
+        }
+
+        #dio_bg_medusa {
+            background: url(/img/dio/logo/medusa-transp.png) no-repeat;
+            height: 510px;
+            width: 380px;
+            right: -10px;
+            top: 6px;
+            z-index: -1;
+            position: absolute;
+        }
+
+        #dio_icon {
+            width: 15px;
+            vertical-align: middle;
+            margin-top: -2px;
+        }
+
+        #quackicon {
+            width: 15px !important;
+            vertical-align: middle !important;
+            margin-top: -2px;
+            height: 12px !important;
+        }
+
+        #dio_settings .green {
+            color: green;
+            border: none;
+        }
+
+        #dio_settings .visible {
+            display: block !important;
+        }
+
+        .town_name_area .button GMHADD {
+            left: -120px !important;
+        }
+
+        /* Chrome Scroollbar Style */
+        #dio_settings ::-webkit-scrollbar {
+            width: 13px;
+        }
+
+        #dio_settings ::-webkit-scrollbar-track {
+            background-color: rgba(130, 186, 135, 0.5);
+            border-top-right-radius: 4px;
+            border-bottom-right-radius: 4px;
+        }
+
+        #dio_settings ::-webkit-scrollbar-thumb {
+            background-color: rgba(87, 121, 45, 0.5);
+            border-radius: 3px;
+        }
+
+        #dio_settings ::-webkit-scrollbar-thumb:hover {
+            background-color: rgba(87, 121, 45, 0.8);
+        }
+
+        /* Button Up */
+        #dio_settings ::-webkit-scrollbar-button:single-button:vertical:decrement {
+            height: 16px;
+            background-image: url(/img/dio/btn/scroll-up-green.png);
+        }
+
+        #dio_settings ::-webkit-scrollbar-button:single-button:vertical:decrement:hover {
+            height: 16px;
+            background-image: url(/img/dio/btn/scroll-up-green-hover.png);
+        }
+
+        /* Button Down */
+        #dio_settings ::-webkit-scrollbar-button:single-button:vertical:increment {
+            height: 16px;
+            background-image: url(/img/dio/btn/scroll-down-green.png);
+        }
+
+        #dio_settings ::-webkit-scrollbar-button:vertical:single-button:increment:hover {
+            height: 16px;
+            background-image: url(/img/dio/btn/scroll-down-green-hover.png);
+        }
+
+        #dio_settings table tr :first-child {
+            text-align: center;
+            vertical-align: top;
+        }
+
+        #dio_settings #dio_version_info {
+            font-weight: bold;
+            height: 40px;
+            margin: -10px 0px -6px 10px;
+        }
+
+        #dio_settings #dio_version_info img {
+            margin: -1px 2px -8px 0px;
+        }
+
+        #dio_settings .icon_types_table {
+            font-size: 0.7em;
+            line-height: 2.5;
+            border: 1px solid green;
+            border-spacing: 10px 2px;
+            border-radius: 5px;
+        }
+
+        #dio_settings .icon_types_table td {
+            text-align: left;
+        }
+
+        #dio_settings table p {
+            margin: 0.2em 0em;
+        }
+
+        #dio_settings .checkbox_new .cbx_caption {
+            white-space: nowrap;
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        #dio_settings .checkbox_new.disabled {
+            cursor: pointer;
+        }
+
+        #dio_settings .dio_settings_tabs {
+            display: flex;
+            max-width: 598px;
+            border: 2px solid darkgreen;
+            background: #2B241A;
+            padding: 1px 1px 0px 1px;
+            right: auto;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            border-bottom: 0px;
+        }
+
+        #dio_settings .dio_settings_tabs li {
+            flex: 1;
+            float: left;
+        }
+
+        #dio_settings .dio_settings_tabs .middle {
+            max-width: 75px;
+        }
+
+        #dio_settings .submenu_link {
+            color: #000;
+        }
+
+        #dio_settings .dio_icon_small {
+            margin: 0px;
+        }
+
+        #dio_settings img {
+            max-width: 100px;
+            margin-right: 10px;
+        }
+
+        #dio_settings #dio_GRCT_table img,
+        #dio_settings #dio_other_table img {
+            max-width: 120px;
+        }
+
+        #dio_settings .content {
+            border: 2px solid darkgreen;
+            border-radius: 5px;
+            border-top-left-radius: 0px;
+            background: rgba(31, 25, 12, 0.1);
+            top: 23px;
+            position: relative;
+            padding: 10px 5px 10px 10px;
+            height: 392px;
+            overflow-y: auto;
+            margin-right: 18px;
+        }
+
+        #dio_settings .content .content_category {
+            display: none;
+        }
+
+        #dio_settings .dio_options_table legend {
+            font-weight: bold;
+        }
+
+        #dio_settings .dio_options_table p {
+            margin: 0px;
+        }
+
+        #dio_settings #dio_donate_btn {
+            filter: hue-rotate(45deg);
+            -webkit-filter: hue-rotate(45deg);
+        }
+
+        #dio_hall table {
+            border-spacing: 9px 3px;
+        }
+
+        #dio_hall table th {
+            text-align: left !important;
+            color: green;
+            text-decoration: underline;
+            padding-bottom: 10px;
+        }
+
+        #dio_hall table td.value {
+            text-align: right;
+        }
+
+        #dio_hall table td.laurel.green {
+            /*background: url("/images/game/ally/founder.png") no-repeat;*/
+            height: 18px;
+            width: 18px;
+            background-size: 100%;
+            border: none;
+        }
+
+        #dio_hall table td.laurel.green2 {
+            background: url("/img/dio/logo/laurel-sprite.png") no-repeat 0%;
+            height: 18px;
+            width: 18px;
+        }
+
+        #dio_hall table td.laurel.bronze {
+            background: url("/img/dio/logo/laurel-sprite.png") no-repeat 25%;
+            height: 18px;
+            width: 18px;
+        }
+
+        #dio_hall table td.laurel.silver {
+            background: url("/img/dio/logo/laurel-sprite.png") no-repeat 50%;
+            height: 18px;
+            width: 18px;
+        }
+
+        #dio_hall table td.laurel.gold {
+            background: url("/img/dio/logo/laurel-sprite.png") no-repeat 75%;
+            height: 18px;
+            width: 18px;
+        }
+
+        #dio_hall table td.laurel.blue {
+            background: url("/img/dio/logo/laurel-sprite.png") no-repeat 100%;
+            height: 18px;
+            width: 18px;
+        }
+
+        #dio_settings .radiobutton .disabled {
+            color: #000000;
+        }
+
+        #dio_langdiv {
+            cursor: pointer;
+        }
+
+        #dio_settings .défaut_s {
+            background: url(/img/dio/btn/reset-icon.png) no-repeat;
+            width: 30px;
+            height: 30px;
+            position: absolute;
+            bottom: -19px;
+            left: 3px;
+            z-index: 100;
+            cursor: pointer;
+        }
+    </style>
+
+    {% assign categories = site.data.features_en %}
+
+    <div id="gpwnd_1002" class="gpwindow_content" style="top: 0px;">
+        <div></div>
+        <div id="dio_settings" class="player_settings section" style="display: block;">
+            <div id="dio_bg_medusa"></div>
+            <div id="dio_bg_david1327"></div>
+
+            <div class="game_header bold">
+                <a id="dio-version" href="https://dio-david1327.github.io/DIO-TOOLS-David1327/code.user.js"
+                    target="_blank" style="color:white">DIO-TOOLS-David1327 (v...)</a>
+                <div style="float: right; margin-top: -2px; margin-right: -5px">
+                    <span class="grepo_input">
+                        <span class="left">
+                            <span class="right">
+                                <select name="dio_langdiv" id="dio_langdiv">
+                                    <option value="Translations" selected>Translations</option>
+                                    <option value="fr">FR</option>
+                                    <option value="en">EN</option>
+                                </select>
+                            </span>
+                        </span>
+                    </span>
+                </div>
+                <div style="float: right; margin-right: 90px;" id="tuto2">
+                    <a target="_blank" style="color:white">BUG</a>
+                </div>
+            </div>
+
+            <div id="dio_version_info" style="color: darkgreen;">
+                <a href="https://dio-david1327.github.io/DIO-TOOLS-David1327/code.user.js" target="_blank"
+                    style="color:darkgreen">
+                    <div class="version_icon green"></div>
+                    <div class="version_text">The version is up to date</div>
+                    <div class="version_icon green"></div>
+                </a>
+            </div>
+
+            <div id="dio_donate_btn" style="position:absolute; right: 50px;top: 28px;">
+                <a class="dio-button button"
+                    href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=7X8R9RK3TWGNN&source=url"
+                    target="_blank">
+                    <span class="don dio-left"><span class="don dio-right"><span class="don dio-middle">Make a
+                                donation</span></span></span>
+                    <span style="clear:both;"></span>
+                </a>
+            </div>
+
+            <div class="défaut_s"></div>
+
+            <!-- Dynamic tabs generated from YAML categories -->
+            <ul class="menu_inner dio_settings_tabs">
+                {% for cat in categories %}
+                {% assign cat_id = "dio_" | append: cat.category | slugify %}
+                <li>
+                    <a class="submenu_link {% if forloop.first %}active{% endif %}" id="{{ cat_id }}"
+                        onclick="switchTab('table-{{ cat.category | slugify }}', this)">
+                        <span class="left"><span class="right"><span class="middle" title="{{ cat.category }}">{{
+                                    cat.category }}</span></span></span>
+                    </a>
+                </li>
+                {% endfor %}
+            </ul>
+
+            <!-- Dynamic table content -->
+            <div class="content">
+                {% for cat in categories %}
+                {% if forloop.first %}
+                <table id="table-{{ cat.category | slugify }}" class="content_category visible"
+                    style="display: table; width: 100%;">
+                    {% else %}
+                    <table id="table-{{ cat.category | slugify }}" class="content_category"
+                        style="display: none; width: 100%;">
+                        {% endif %}
+                        <tbody>
+                            {% for item in cat.items %}
+                            <tr>
+                                <td style="width: 100px; text-align: center;">
+                                    {% if item.icon %}
+                                    <img src="{{ item.icon | relative_url }}" alt="{{ item.id }}">
+                                    {% else %}
+                                    <img src="" alt="">
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    <div id="{{ item.id }}" class="checkbox_new checked green">
+                                        <div class="cbx_icon"></div>
+                                        <div class="cbx_caption">{{ item.title }}</div>
+                                    </div>
+                                    {% if item.title2 %}
+                                    <br>
+                                    <div id="{{ item.id }}" class="checkbox_new checked green">
+                                        <div class="cbx_icon"></div>
+                                        <div class="cbx_caption">{{ item.title2 }}</div>
+                                    </div>
+                                    {% endif %}
+                                    <p>{{ item.description }}</p>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                    {% endfor %}
+            </div>
+
+            <div style="bottom: -42px; font-weight: bold; position: absolute; width: 99%;">
+                <a id="tuto" style="font-weight:bold; float:left">
+                    <div alt=""
+                        style="float:left;height:19px;margin:0px 5px -3px;  background: url(/img/dio/logo/laurel-sprite.png) no-repeat 0%; width: 18px;">
+                    </div>
+                    <span>Useful information</span>
+                </a>
+                <span style="font-weight:bold; float:right; margin-left:20px;">
+                    Forum: <a id="link_contact"
+                        href="https://en.forum.grepolis.com/index.php?threads/dio-tools-david1327.79567/"
+                        target="_blank">DIO-TOOLS-David1327</a>
+                </span>
+                <a id="link_forum" target="_blank" style="font-weight:bold; float:right">
+                    <img src="https://dio-david1327.github.io/img/dio/btn/lien.png" alt=""
+                        style="margin: 0px 5px -3px 5px;">
+                    <span>DIO-TOOLS-David1327</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function switchTab(tableId, element) {
+            // Hide all category tables
+            document.querySelectorAll('.content_category').forEach(t => {
+                t.style.display = 'none';
+                t.classList.remove('visible');
+            });
+            // Remove active class from all tabs
+            document.querySelectorAll('.submenu_link').forEach(l => {
+                l.classList.remove('active');
+            });
+
+            // Show targeted table and activate clicked tab
+            const target = document.getElementById(tableId);
+            if (target) {
+                target.style.display = 'table';
+                target.classList.add('visible');
+            }
+            element.classList.add('active');
+        }
+
+
+        fetch("https://dio-david1327.github.io/DIO-TOOLS-David1327/Version.js")
+            .then(response => response.text())
+            .then(data => {
+                const version = data.match(/dio_latest_version\s*=\s*['"]([^'"]+)['"]/);
+
+                if (version) {
+                    document.querySelector('#dio-version').textContent =
+                        `DIO-TOOLS-David1327 (v${version[1]})`;
+                }
+            })
+            .catch(error => console.error("Error fetching version:", error));
+    </script>
+
+</body>
+
+<script>
+    document.getElementById("dio_langdiv").addEventListener("change", function () {
+        if (this.value === "fr") window.location.href = "/" + this.value + "/settings-widget.html";
+        else return
+    });
+</script>

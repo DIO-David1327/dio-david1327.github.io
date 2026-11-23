@@ -1,0 +1,80 @@
+- id: Q1
+  question: "Q1: How to install it?"
+  answer: |
+    Your browser needs **Tampermonkey** to run the script.<br>
+    If you already have it installed, you should see the
+    <img src="/img/site/icon-tampermonkey.png" alt="tampermonkey icon" style="height: 18px; vertical-align: middle;" />
+    icon in the top-right corner of your browser window.<br>
+    
+    If it is not installed yet, follow step 1. If it is already installed, skip straight to step 2.
+
+    ***1) Installing Tampermonkey***<br>
+    Click your browser's icon below:<br>
+    <a href="https://chrome.google.com/webstore/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?" class="image" target="_blank" style="margin-right: 8px;"><img alt="Google Chrome" src="/img/logo/chrome-logo.png" title="Google Chrome" /></a>
+    <a href="https://addons.mozilla.org/firefox/addon/tampermonkey/" class="image" target="_blank" style="margin-right: 8px;"><img alt="Mozilla Firefox" src="/img/logo/firefox-logo.png" title="Mozilla Firefox" /></a>
+    <a href="https://www.microsoft.com/store/apps/9NBLGGH5162S" class="image" target="_blank" style="margin-right: 8px;"><img alt="Microsoft Edge" src="/img/logo/microsoft-edge-logo.png" title="Edge" /></a>
+    <a href="https://addons.opera.com/extensions/details/tampermonkey-beta/" class="image" target="_blank" style="margin-right: 8px;"><img alt="Opera" src="/img/logo/opera-logo.png" title="Opera" /></a>
+    <a href="https://www.tampermonkey.net/?browser=safari" class="image" target="_blank"><img alt="Safari" src="/img/logo/safari-logo.png" title="Safari" /></a><br>
+    Click **Add to Chrome / Firefox** (or **Get**).<br>
+    If you don't see the Tampermonkey icon
+    <img src="/img/site/icon-tampermonkey.png" alt="tampermonkey icon" style="height: 18px; vertical-align: middle;" />
+    in the top-right corner, restart your browser.
+
+    ***2) Installing DIO-TOOLS-David1327***<br>
+    Click this link: <a href="/DIO-TOOLS-David1327/code.user.js" target="_blank">DIO-TOOLS-David1327</a> to install the script in Tampermonkey, then click **Install**.<br>
+    Then open or refresh the **Grepolis** website.<br>
+    To make sure the script is active, you should see the number **"1"** on a red background next to the Tampermonkey icon.<br>
+    On the right sidebar of the main game screen, you should also see the jellyfish icon:
+    <img src="/img/logo/bouton-dio-parametres.png" alt="jellyfish icon" style="height: 22px; vertical-align: middle;" />
+
+- id: Q2
+  question: 'Q2: Enable "Developer mode"'
+  answer: |
+    You need to enable **Developer mode** in your browser's extensions. Follow our tutorial:
+
+    <div style="margin: 10px 0;">
+      <iframe src="https://www.youtube.com/embed/00y08L8Mh6I" title="Enable developer mode tutorial" frameborder="0" allowfullscreen style="width: 100%; aspect-ratio: 16 / 9; height: auto; border-radius: 8px;"></iframe>
+    </div>
+
+    Here is what it looks like in pictures:
+
+    1. Open your browser's extension settings by clicking the extensions icon, then select **Manage extensions**.
+
+       ![Browser extension settings](/img/faq/en/manage_extension.png)
+
+    2. Turn on **Developer mode**, then click **Update**. Feel free to restart your browser.
+
+       ![Developer mode](/img/faq/en/Mode-developpeur.png)
+
+- id: Q3
+  question: "Q3: Permission to run userscripts"
+  answer: |
+    For users of the Tampermonkey extension (version 5.3+) on a Chromium/Chrome-based browser, it is necessary to enable either the **"Allow User Scripts"** toggle (in the extension settings) or **Developer mode**.
+
+    **Why is permission to run userscripts needed?**<br>
+    An additional permission is required due to the two-step authorization process for userscripts: the `userScripts` permission and enabling either the toggle or Developer mode. The `userScripts` permission alone does not trigger a warning during installation, allowing users to stay in control of script execution.
+
+    1. Right-click the **Tampermonkey** icon **(1)**, then select **Manage extension** **(2)**.
+
+       ![Tampermonkey settings](/img/faq/en/manage_extension_Tampermonkey.png)
+
+    2. Find and turn on the **"Allow User Scripts"** toggle.
+
+       ![Enable userscripts](/img/faq/en/userscripts_toggle.png)
+
+- id: Q4
+  question: "Q4: How to enable/disable"
+  answer: |
+    **To disable the script:**<br>
+    Click the
+    <img src="/img/site/icon-tampermonkey.png" alt="tampermonkey icon" style="height: 18px; vertical-align: middle;" />
+    **Tampermonkey** icon, find the script in the list, and click the green circle so it turns red (the script is now disabled).<br>
+    After refreshing Grepolis, the Tampermonkey counter remains visible, but the jellyfish icon no longer appears.
+
+    **To enable the script:**<br>
+    Click the
+    <img src="/img/site/icon-tampermonkey.png" alt="tampermonkey icon" style="height: 18px; vertical-align: middle;" />
+    **Tampermonkey** icon, find the script in the list, and click the red circle so it turns green (the script is now enabled).<br>
+    After refreshing Grepolis, both the Tampermonkey counter and the jellyfish icon are back.
+
+    ![Enable or disable the script](/img/site/How to turn on_off.png)

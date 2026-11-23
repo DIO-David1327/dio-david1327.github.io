@@ -1,0 +1,700 @@
+# 
+- category: "Unités"
+  items:
+  - id: dio_ava
+    title: L'aperçu des unités
+    title2: Numéro de Mer
+    icon: "/img/site/Features/autre/ocean-number.png"
+    detail_img: "/img/site/Features/Units-overview_Ocean-number.png"
+    description: Indique les unités de toutes les villes directement sur l'interface.
+    howto: Cette fonction affiche un récapitulatif visuel et interactif des unités directement sur l'interface principale, vous permettant de suivre l'état de vos troupes en un coup d'œil.
+    Fonction: |
+      - **Compteur d'unités en direct :** Intègre un widget circulaire au centre de la mini-carte affichant le nombre d'unités sélectionnées pour la ville active ou l'ensemble du groupe.
+      - **Fenêtre de gestion détaillée :** Accessible d'un clic sur le widget ou via le bouton dédié, elle permet de choisir quelles unités afficher en temps réel.
+      - **Filtres par catégorie :** Propose un menu complet pour basculer instantanément entre différentes vues :<br>
+      ![units-overview-button-horizontal-fr](https://grepolis-david1327.e-monsite.com/medias/images/units-overview-button-horizontal-fr.png)<br>
+        - *Total* : Toutes les unités présentes dans vos villes,
+        - *Disponible* : Unités présentes dans vos cités (hors soutien sortant),
+        - *Extérieur* : Unités actuellement envoyées en soutien chez d'autres joueurs,
+        - *Soutien* : Unités de soutien reçues d'autres joueurs dans vos villes.
+      - **Gestion des groupes :** Entièrement compatible avec le tri et la sélection par groupes de villes de l'Administrateur.
+      
+  - id: dio_sen
+    title: "Unités envoyées"
+    icon: "/img/site/Features/autre/unites-envoyees.png"
+    detail_img: "/img/site/Features/Sent-units.png"
+    description: Affiche les unités envoyées dans la fenêtre attaque/support.
+    howto: Cette fonction affiche un récapitulatif cumulatif des unités que vous envoyez en attaque ou en soutien directement dans la fenêtre d'envoi des troupes.
+    Fonction: |
+      - **Suivi cumulé des envois :** S'abonne aux événements de départ de troupes pour comptabiliser automatiquement les unités (terrestres, navales ou mythiques) engagées en attaque ou en défense.
+      - **Boîte récapitulative intégrée :** Ajoute un encadré stylisé dans la fenêtre d'attaque/soutien affichant les icônes et les quantités exactes de troupes envoyées, évitant de multiplier les calculs manuels ou de consulter chaque rapport.
+      - **Réinitialisation rapide :** Intègre un bouton de remise à zéro pour effacer le compteur et repartir sur un nouveau suivi tactique à tout moment.
+
+  - id: dio_str
+    title: "Force unitaire"
+    icon: "/img/site/Features/autre/unit-strength.png"
+    detail_img: "/img/site/Features/Unit-strength.png"
+    description: Ajoute des tableaux de force unitaire dans les différentes armes.
+    howto: Cette fonction intègre des tableaux d'analyse de la force unitaire directement dans les différentes interfaces du jeu (menu des unités, caserne, fenêtre de conquête/siège, etc.) pour évaluer instantanément la puissance offensive ou défensive de vos troupes.
+    Fonction: |
+      - **Calcul des forces offensives et défensives :** Permet de basculer entre la force de défense (par type de dégâts : contondant, tranchant, distance) et la force d'attaque globale de la ville.
+      - **Intégration multi-fenêtres :** Affiche des encadrés dédiés dans le menu latéral des unités, dans l'aperçu des troupes de la caserne, ainsi que pour les troupes de siège en cours de conquête.
+      - **Suivi de la population :** Calcule et affiche également l'espace de population total occupé par les unités de la ville directement dans la caserne.
+
+  - id: dio_tra
+    title: "Capacité de transport"
+    icon: "/img/site/Features/autre/transport-capacity.png"
+    detail_img: "/img/site/Features/Transport-capacity.png"
+    description: Affiche la capacité de transport occupée et disponible dans le menu des unités.
+    howto: Cette fonction intègre un module de calcul de la capacité de transport directement dans le menu des unités navales, vous permettant de comparer instantanément la population de vos troupes et la capacité de vos navires de transport.
+    Fonction: |
+      - **Calcul en temps réel (Population / Capacité) :** Affiche le ratio entre l'espace de population requis par vos unités terrestres et la capacité de transport offerte par vos navires (petits et grands transporteurs, en tenant compte de la recherche Couchettes).
+      - **Indicateur de couleur dynamique :** La valeur s'affiche en **vert** si la capacité de transport est suffisante et passe en **rouge** (avec indication du nombre de navires manquants en infobulle) si les transports font défaut.
+      - **Options interactives :** 
+        - Un bouton de bascule permet d'inclure ou d'exclure les unités en cours de recrutement dans la caserne/le port.
+        - Un clic sur l'icône du navire permet d'alterner entre la prise en compte des petits transporteurs ou des grands transporteurs.
+
+  - id: dio_com
+    title: "Comparaison des unités"
+    icon: "/img/site/Features/autre/Unit-Comparison.png"
+    detail_img: "/img/site/Features/Unit-Comparison.png"
+    description: "Ajoute des tableaux de comparaison des unités."
+    howto: Cette fonction intègre un tableau comparatif complet de toutes les unités du jeu, permettant d'analyser et de confronter leurs statistiques en un seul endroit.
+    Fonction: |
+      - **Accès rapide depuis l'interface :** Ajoute un bouton dédié en forme de casque vert sur la mini-carte (juste au-dessous du bouton d'accès à la ville actuelle) pour ouvrir instantanément la fenêtre de comparaison.
+      - **Onglets par type de combat :** Permet de filtrer et de basculer entre les différentes catégories d'unités :
+        - *Unités navales (Mer)*
+        - *Unités à distance*
+        - *Unités perçantes (Tranchant)*
+        - *Unités contondantes (Assommant/Émoussé)*
+      - **Données techniques détaillées :** Compare pour chaque unité la force d'attaque, la défense moyenne, la vitesse, le butin (ou capacité de transport), les coûts de ressources (bois, pierre, argent), le coût en faveurs divines ainsi que le temps de recrutement.<br>
+        ![icône tampermonkey](https://grepolis-david1327.e-monsite.com/medias/images/unit-comparison-using-units-overview--1.png)
+        ![icône tampermonkey](https://grepolis-david1327.e-monsite.com/medias/images/unit-comparison-using-1.png)
+
+  - id: dio_Rtt
+    title: "Suppression des info-bulles de l'unité"
+    #icon: ""
+    #detail_img: ""
+    description: ""
+    howto: Cette fonction permet de désactiver l'affichage intempestif des info-bulles (tooltips) sur les icônes d'unités à travers différentes fenêtres du jeu pour fluidifier la navigation.
+    Fonction: |
+      - **Suppression des événements de survol :** Désactive proprement les déclencheurs de survol sur les éléments d'unités ciblés.
+      - **Gestion par type de fenêtre :** Adapte sa cible selon le contexte spécifié (fenêtres d'attaque, remparts, caserne et le port, ou sélecteur universel par défaut).
+
+# 
+- category: "Ville"
+  items:
+  - id: dio_tic
+    title: Icônes des villes
+    title2: Détection automatique
+    icon: "/img/dio/settings/icones-des-villes.90px.png"
+    detail_img: 
+    description: |
+      Chaque ville reçoit une icône pour le type de ville (détection automatique)
+      <table class="icon_types_table"><tbody><tr><td style="width:115px"><div class="dio_icon_small townicon_lo"></div>Off terrestre</td><td><div class="dio_icon_small townicon_fo"></div>Unités Mythiques Off</td><td><div class="dio_icon_small townicon_so"></div>Off naval</td><td><div class="dio_icon_small townicon_no"></div>À l'extérieur</td></tr><tr><td><div class="dio_icon_small townicon_ld"></div>Déf terrestre</td><td><div class="dio_icon_small townicon_fd"></div>Unités Mythiques Def</td><td><div class="dio_icon_small townicon_sd"></div>Déf naval</td><td><div class="dio_icon_small townicon_po"></div>Vide</td></tr></tbody></table>
+      Des icônes supplémentaires sont disponibles pour la sélection manuelle:
+      <br><div class="dio_icon_small townicon_sh"></div><div class="dio_icon_small townicon_di"></div><div class="dio_icon_small townicon_un"></div><div class="dio_icon_small townicon_ko"></div><div class="dio_icon_small townicon_ti"></div><div class="dio_icon_small townicon_gr"></div><div class="dio_icon_small townicon_dp"></div><div class="dio_icon_small townicon_re"></div><div class="dio_icon_small townicon_wd"></div><div class="dio_icon_small townicon_st"></div><div class="dio_icon_small townicon_si"></div><div class="dio_icon_small townicon_bu"></div><div class="dio_icon_small townicon_he"></div><div class="dio_icon_small townicon_ch"></div><div class="dio_icon_small townicon_bo"></div><div class="dio_icon_small townicon_fa"></div><div class="dio_icon_small townicon_wo"></div>
+    howto: Cette fonction améliore l'interface de gestion en affichant une icône personnalisée à côté du nom de chaque ville pour identifier instantanément sa spécialisation ou son orientation tactique.
+    Fonction: |
+      - **Détection et classification automatique :** Analyse automatiquement la composition des unités de la ville pour lui attribuer une icône adaptée (Offensive terrestre, Défensive terrestre, Offense navale, Défense navale, Unités mythiques, Troupes à l'extérieur ou Ville vide).
+      - **Sélection manuelle et large catalogue d'icônes :** Un menu contextuel interactif accessible au clic permet de choisir et d'assigner manuellement un large éventail d'icônes thématiques (ressources, faveur, unités spécifiques, bâtiments, etc.).
+      - **Optimisation de la mise en page :** Réajuste l'alignement à gauche de la liste des villes et synchronise l'affichage des icônes à la fois dans l'interface principale et directement sur la carte du monde.
+
+  - id: dio_til
+    title: Liste de ville
+    icon: /img/dio/settings/liste-de-ville.90px.png
+    detail_img: 
+    description: Ajoute les icônes de la ville à la liste de la ville
+    howto: Cette fonction enrichit considérablement le menu déroulant de la liste des villes en s'appuyant directement sur le système d'icônes des villes, tout en y ajoutant des indicateurs stratégiques pour accélérer votre gestion quotidienne.
+    Fonction: |
+      - **Affichage des icônes de villes :** Intègre directement devant chaque nom de ville l'icône de spécialisation attribuée (via la détection automatique ou votre sélection manuelle), permettant d'identifier le rôle de vos cités en un clin d'œil.
+      - **Indicateur de population disponible :** Affiche à droite de chaque ville le pourcentage de population libre avec un code couleur intuitif selon le seuil restant (vert pour ≥ 75 %, jaune/doré entre 50 % et 74 %, rouge foncé entre 25 % et 49 %, et rouge vif en dessous de 25 %).
+      - **Infobulle détaillée au survol :** Maintenir le curseur sur le nom d'une ville dans la liste (pendant 0,5 seconde) ouvre une fenêtre d'aperçu rapide affichant les troupes et informations clés de la cité sans avoir à changer de ville.
+      - **Ergonomie optimisée :** Réaligne le texte à gauche et ajuste l'emplacement des icônes de quêtes d'île et des boutons de centrage pour une lecture fluide et sans chevauchement.
+
+  - id: dio_tim
+    title: Carte
+    title2: Icônes Popup
+    icon: /img/dio/settings/map.90px.png
+    detail_img: 
+    description: |
+      Définit les icônes de la ville sur la carte stratégique
+      <table id="Town_Popup" width="60%"><tbody><tr><td width="20%"><div id="dio_tpt" class="checkbox_new checked green"><div class="cbx_icon"></div><div class="cbx_caption">Unités</div></div></td><td width="20%"><div id="dio_tis" class="checkbox_new checked green"><div class="cbx_icon"></div><div class="cbx_caption">Soutien</div></div></td><td width="20%"><div id="dio_tih" class="checkbox_new checked green"><div class="cbx_icon"></div><div class="cbx_caption">Héros</div></div></td><td width="20%"><div id="dio_tir" class="checkbox_new checked green"><div class="cbx_icon"></div><div class="cbx_caption">Ressources</div></div></td></tr></tbody></table>
+    howto: Cette fonction améliore la carte stratégique et la vue de l'île en personnalisant l'affichage des villes et en introduisant des info-bulles (popups) interactives et détaillées au survol.
+    Fonction: |
+      - **Personnalisation des icônes de carte :** Remplace les repères standard par les icônes de spécialisation des villes sur la carte du monde et la mini-carte, avec des contours distinctifs et des effets visuels au survol (luminosité, zoom, mode nuit).
+      - **Info-bulle contextuelle au survol (Popup) :** 
+        Affiche instantanément un panneau complet d'informations lorsque le curseur survole une ville sur la carte ou la liste :
+        - **Nom et Groupes :** Rappel du nom de la cité et de son ou ses groupes de villes associés (via le Curateur).
+        - **Mouvements de troupes :** Compteur en temps réel des attaques entrantes et des renforts en route.
+        - **Unités et Remparts :** Aperçu détaillé des troupes présentes dans la ville et niveau actuel du mur d'enceinte.
+        - **Unités en soutien :** Suivi des troupes alliées stationnées en renfort.
+        - **Ressources et Faveur :** État des stocks de bois, de pierre, de fer, de population libre, de faveur divine (et de la rage d'Arès) avec alertes visuelles en cas de stockage plein.
+        - **Données stratégiques :** Niveau de la cache d'espionnage, héros affecté avec son niveau, et divinité vénérée.
+      - **Options modulaires indépendantes :** Permet d'activer ou désactiver individuellement l'affichage de chaque module d'information dans le popup (Unités, Soutien, Héros, Ressources).
+
+  - id: dio_Tow
+    title: BBcode de la ville
+    icon: /img/dio/settings/bbcode-ville.jpg
+    detail_img: 
+    description: Ajoute le bbcode de la ville à la tab de la ville. Fonction Quack
+    howto: Cette fonction (fonction Quack) ajoute un raccourci direct dans la zone du nom de ville pour générer et copier instantanément le code BB de la cité active.
+    Fonction: |
+      - **Génération rapide du BBCode :** Intègre un bouton cliquable orné du logo Grepolis près du nom de la ville pour afficher le champ de saisie contenant la balise dédiée (`[town]ID_VILLE[/town]`).
+      - **Copie directe dans le presse-papier :** Un bouton de copie contextuel (avec info-bulle) permet de copier le code généré en un seul clic, prêt à être collé sur le forum d'alliance ou dans les messages.
+      - **Sélection automatique :** Le champ de texte se sélectionne automatiquement au clic ou au focus pour faciliter la copie manuelle si nécessaire.
+
+  - id: dio_Tol
+    title: Liste des villes en BB-Code
+    icon: /img/dio/settings/cities-BB-Code.png
+    detail_img: 
+    description: Copier & colle. Fonction Quack
+    howto: Cette fonction (fonction Quack) ajoute un bouton d'exportation directement dans le menu déroulant des groupes de villes pour convertir et copier la liste complète de vos cités au format BBCode, prête à être partagée sur le forum d'alliance ou par message.
+    Fonction: |
+      - **Génération d'un tableau BBCode structuré :** Crée automatiquement un tableau formaté contenant le numéro de la ville, son lien cliquable (`[town]...[/town]`), son nombre de points ainsi que sa mer d'appartenance.
+      - **Prise en charge des groupes de villes (Curateur) :** Permet d'exporter au choix l'intégralité de vos cités ou uniquement celles d'un groupe spécifique, avec mention du nom du groupe et du compteur total en en-tête.
+      - **Découpage automatique par tranches de 60 villes :** Pour contourner la limite de caractères et de balises (`[`) imposée par les messages et le forum de Grepolis, la liste est automatiquement divisée en plusieurs blocs distincts (`1/2`, `2/2`, etc.) dès que vous dépassez 60 cités.
+      - **Copie rapide en un clic :** Chaque bloc généré dispose de son propre bouton de copie dédié pour transférer instantanément le code dans votre presse-papier.
+
+  - id: dio_Toh
+    title: Héros
+    icon: /img/update/Capture-d-ecran-2024-10-26-182226.png
+    detail_img: 
+    description: Ajoue des héros dans la liste des villes
+    howto: Cette fonction enrichit le menu déroulant de la liste des villes en y affichant directement les héros assignés à chacune de vos cités, permettant de visualiser leur répartition d'un seul coup d'œil.
+    Fonction: |
+      - **Affichage direct dans la liste des villes :** Ajoute l'icône miniature officielle du héros affecté à côté du nom de la ville correspondante, accompagnée de son niveau actuel en surimpression.
+      - **Info-bulle détaillée au survol :** Passer le curseur sur l'icône d'un héros ouvre une fenêtre contextuelle complète affichant son portrait agrandi, son nom, sa catégorie (guerre ou sagesse) ainsi que son niveau exact.
+      - **Compatibilité et ergonomie :** Masque automatiquement les éventuels doublons d'icônes générés par d'autres scripts (comme GRCRT) pour conserver une interface propre, claire et sans chevauchement.
+
+# 
+- category: "Forum"
+  items:
+  - id: dio_sml
+    title: Smileys
+    icon: /img/dio/settings/smiley-box.90px.png
+    detail_img: 
+    description: |
+      Rajoutes une boite de smilies à la boite de bbcode
+      <br><img src="/img/smileys/mttao_wassermann.gif"> <img src="/img/smileys/herzen02.gif"> <img src="/img/smileys/i-love-grepolis.gif"> <img src="/img/smileys/i-lovo-grepolis.gif"> <img src="/img/smileys/twitter.gif"> <img src="/img/smileys/bier.gif">
+    howto: Cette fonction intègre une boîte de sélection d'émoticônes directement dans la barre d'outils BBCode pour tous les champs de saisie de texte du jeu (forum d'alliance, messages et blocs-notes).
+    Fonction: |
+      - **Intégration transparente du BBCode :** Ajoute un bouton dédié orné d'un smiley dans la barre d'outils textuelle pour ouvrir une fenêtre contextuelle d'émoticônes.
+      - **Large bibliothèque thématique :** Donne accès à une vaste collection d'émoticônes issues de GreenSmilies ainsi qu'à des smileys exclusifs aux couleurs de Grepolis (classés par catégories : standard, nature, personnes, fêtes, amour, halloween, Noël, lettres et chiffres).
+      - **Insertion automatique :** Un simple clic sur un smiley insère instantanément sa balise d'image formatée (`[img]...[/img]`) à l'emplacement exact de votre curseur dans la zone de texte.
+      
+      - Les smileys sont aussi disponibles dans le forum officiel.
+        - Il suffit de faire glisser le smiley pour l'insèrer à l'emplacement de la zone de texte.
+
+  - id: dio_bbc
+    title: Formulaire de défense
+    icon: /img/dio/settings/formulaire-de-defense.90px.png
+    detail_img: 
+    description: |
+      Ajout d'un bouton dans la barre BBCode pour un formulaire de défense automatique
+      <br><img src="/img/dio/settings/formulaire-de-defense.png" alt="" style="max-width:none !important;">
+    howto: Cette fonction ajoute un bouton dédié aux formulaires de défense automatiques dans la barre d'outils BBCode, permettant de générer rapidement un rapport complet et structuré de la ville pour vos demandes de renforts sur le forum d'alliance ou par message.
+    Fonction: |
+      - **Génération automatique de formulaires BBCode :** Insère instantanément un modèle formaté comprenant les informations clés de la ville active (lien de ville, nom du joueur, niveau des remparts, de la tour, etc.).
+      - **Paramètres de personnalisation optionnels via un panneau de sélection :**
+        - **Unités détaillées :** Permet d'inclure la liste complète des troupes terrestres et navales présentes, ou d'afficher une somme défensive globale calculée automatiquement.
+        - **Bonus premium :** Intègre l'état des recherches clés (phalange, bélier), des conseillers premium (Commandant, Capitaine, Grand Prêtre) et de la faveur divine.
+        - **Quantité d'argent :** Affiche le niveau des réserves de la grotte.
+        - **Mouvements de troupes (expérimental) :** Répertorie automatiquement les déplacements et attaques en cours vers la ville avec leurs horaires d'arrivée estimés.
+      - **Intégration transparente :** Compatible avec l'ensemble des éditeurs de texte du jeu (forum d'alliance, messagerie et blocs-notes).
+
+  - id: dio_Fdm
+    title: Sélectionner et supprimer plusieur messages
+    icon: /img/dio/settings/deletemultiple.png
+    detail_img: 
+    description: Vous pouvez supprimer plus de un commentaire. Fonction Quack
+    howto: Cette fonction (fonction Quack) améliore la gestion des messages et des discussions sur le forum d'alliance en ajoutant une case à cocher globale pour sélectionner et supprimer rapidement plusieurs messages en un seul clic.
+    Fonction: |
+      - **Sélection multiple globalisée :** Ajoute une case à cocher maître dans le pied de page du forum dès que plusieurs messages ou commentaires sont détectés.
+      - **Coche / Décoche de masse :** Un clic sur cette case permet de sélectionner ou de désélectionner simultanément toutes les cases à cocher des messages présents sur la page.
+      - **Aide contextuelle :** Intègre une info-bulle explicative au survol pour guider l'utilisateur dans le marquage global des messages à supprimer.
+
+# 
+- category: "Commerce"
+  items:
+  - id: dio_rec
+    title: Commerce de recrutement
+    icon: /img/dio/settings/recruiting-trade.90px.png
+    detail_img: /img/update/Capture-d-ecran-2024-10-26-181710.png
+    description: |
+      Prolonge la fenêtre du commerce par un commerce de recrutement<br>
+      <img src="/img/update/Capture-d-ecran-2024-02-11-141008.png" style="border: 2px solid rgb(158, 133, 78); max-height:none; max-width:none;">
+    howto: Cette fonction étend considérablement les fonctionnalités de la fenêtre de commerce en introduisant un module de « Commerce de recrutement » intelligent basé sur les ratios de ressources des unités et des bâtiments.
+    Fonction: |
+      - **Calcul des ratios par type d'unité ou de bâtiment :** Permet de sélectionner une unité militaire, un niveau de bâtiment (mur, cache) ou des festivités pour répartir automatiquement et proportionnellement vos ressources en fonction de leur coût de production exact.
+      - **Gestion double de la capacité :** 
+        - **Capacité : Maximum** : Calcule le commerce en tenant compte de la capacité actuelle de votre entrepôt et de votre capacité d'expédition disponible.
+        - **Capacité : Tout** : Exploite l'intégralité de la capacité maximale de l'entrepôt.
+      - **Sélecteur de pourcentage et curseur horizontal :** Ajustez facilement le volume de ressources à échanger à l'aide d'un sélecteur interactif rapide.
+      - **Marquages visuels et indicateurs :** Intègre des repères colorés (verts et rouges) pour identifier en un coup d'œil les ratios optimaux, les limites de stock et l'état des festivités de la ville.
+
+  - id: dio_per
+    title: Commerce de pourcentage
+    icon: /img/dio/settings/percentage-trade.png
+    detail_img: /img/update/Capture-d-ecran-2024-10-26-181710.png
+    description: Prolonge la fenêtre du commerce par un commerce de pourcentage
+    howto: Cette fonction ajoute un bouton de répartition proportionnelle (« Commerce de pourcentage ») directement dans la fenêtre d'échange et de livraison des ressources de l'Agora ou des Merveilles du Monde.
+    Fonction: |
+      - **Répartition proportionnelle automatique :** Analyse instantanément le stock actuel de vos ressources (bois, pierre, fer) dans la ville active pour calculer leur part en pourcentage par rapport au total.
+      - **Ajustement de la capacité d'échange :** Distribue automatiquement votre capacité de transport maximale disponible en respectant exactement ces mêmes proportions pour chaque type de ressource.
+      - **Gestion intelligente des limites d'entrepôt :** Le script vérifie la capacité restante de l'entrepôt de destination (ou des Merveilles) et redistribue automatiquement l'excédent sur les autres ressources si l'une d'elles atteint sa limite maximale, évitant ainsi tout gaspillage ou dépassement.
+      - **Basculement rapide (Toggle) :** Un premier clic applique et répartit les pourcentages de transport, tandis qu'un second clic réinitialise instantanément les quantités à zéro.
+  
+  - id: dio_Tti
+    title: Commerce de ressources pour les festival
+    icon: /img/dio/settings/towntradeimprovement.jpg
+    detail_img: 
+    description: Cliquer dessus et il ne s'échange que vers un festival. Fonction Quack
+    howto: Cette fonction (fonction Quack) améliore l'interface de la fenêtre de commerce en y ajoutant des boutons de remplissage rapide et un indicateur précis des ressources manquantes pour combler vos entrepôts ou financer vos célébrations.
+    Fonction: |
+      - **Indicateur de ressources manquantes :** Affiche en temps réel le volume exact de ressources nécessaires (`►`) pour remplir complètement chaque type de stockage dans la ville ciblée.
+      - **Boutons de transfert rapide (Max) :** Intègre des flèches d'action rapide à côté de chaque ressource (bois, pierre, fer) pour ajuster instantanément la quantité à transporter au maximum de vos capacités d'échange disponibles.
+      - **Optimisation pour les festivals :** Permet en un clic d'échanger et d'acheminer précisément les volumes de ressources requis pour lancer vos festivals ou célébrations de ville sans calcul manuel.
+      - **Automatisation des champs de saisie :** Calcule automatiquement l'arrondi et injecte la valeur optimale directement dans le champ de saisie du commerce correspondant.
+
+# 
+- category: "Disposition"
+  items:
+  - id: dio_sim
+    title: Simulateur
+    icon: /img/dio/settings/simulateur.png
+    detail_img: 
+    description: Modification de la présentation du simulateur
+    howto: Cette fonction transforme en profondeur l'interface du simulateur de combat de l'Agora en optimisant sa mise en page, en intégrant un panneau complet de calcul de puissance et de pertes.
+    Fonction: |
+      - **Optimisation de la mise en page :** Réorganise l'agencement des blocs (unités terrestres, navales, héros et dieux) pour réduire les espaces vides et rendre le simulateur plus compact et ergonomique.
+      - **Calculateur de puissance unitaire en temps réel :** Analyse les unités saisies pour afficher dynamiquement la force offensive et défensive par type de dégâts (contendants, tranchants, distance et naval).
+      - **Estimation détaillée des pertes (Ressources, Faveur, Population) :** Calcule instantanément le coût total des pertes en ressources (bois, pierre, fer convertis et formatés), en faveur divine et en population pour l'attaquant comme pour le défenseur, incluant même l'impact de la destruction des niveaux de remparts.
+      - **Force unitaire automatisée :** Synchronise automatiquement la force unitaire pour les types d'unités saisis et prend en charge les transferts directs depuis les rapports d'espionnage.
+  
+  - id: dio_tsk
+    title: Barre de tâches
+    icon: /img/dio/settings/barre-de-taches.png
+    detail_img: 
+    description: La barre de tâches augmente
+    howto: Cette fonction agrandit et recentre la zone des fenêtres réduites au bas de l'écran, vous permettant de conserver un plus grand nombre de fenêtres minimisées visibles simultanément sans qu'elles ne se chevauchent ou ne soient masquées.
+    Fonction: |
+      - **Élargissement de la zone d'affichage :** Augmente la largeur de la barre des fenêtres réduites à 150 % de sa taille initiale.
+      - **Recentrage automatique :** Décale le conteneur de 25 % vers la gauche afin de maintenir un alignement parfaitement symétrique et centré dans l'interface du jeu.
+      - **Gestion multitâche facilitée :** Permet d'accéder beaucoup plus facilement aux différentes fenêtres minimisées (rapports, messages, bâtiments ou aperçus) lors de sessions de jeu intenses.
+  
+  - id: dio_pop
+    title: Popup de faveur
+    icon: /img/dio/settings/popup-de-faveur.90px.png
+    detail_img: 
+    description: Change la popup de faveur
+    howto: Cette fonction remplace la fenêtre contextuelle (tooltip) par défaut de la barre supérieure par une infobulle visuelle et complète, affichant en un coup d'œil l'état de vos faveurs divines et de votre fureur.
+    Fonction: |
+      - **Tableau synoptique des dieux :** Affiche une grille sous forme de tableau interactif regroupant uniquement les dieux que vous révérez (via vos temples actuels), illustrés par leurs mini-icônes officielles.
+      - **Suivi détaillé des stocks et productions :** Pour chaque divinité, le pop-up indique le montant actuel de faveur accumulé ainsi que le taux de production horaire (`+`). 
+      - **Alertes de seuil dynamique :** Le texte change de couleur automatiquement (bleu par défaut, ou rouge vif) lorsque le stockage de faveur ou de fureur atteint son maximum, prévenant ainsi tout gaspillage.
+      - **Intégration de la Fureur :** Ajoute également un conteneur dédié pour suivre précisément l'état actuel de la fureur par rapport au maximum autorisé
+
+  - id: dio_con
+    title: Menu contextuel
+    icon: /img/dio/settings/contextmenu.90px.png
+    detail_img: 
+    description: Échangée "Sélectionner ville" et "Aperçu de la ville" dans le menu contextuel
+    howto: Cette fonction réorganise et optimise le comportement du menu contextuel qui s'affiche lors d'un clic sur une ville de la carte, en inversant la disposition des actions principales pour un accès plus rapide.
+    Fonction: |
+      - **Inversion des boutons d'action :** Échange la position des boutons « Sélectionner la ville » et « Aperçu de la ville » pour placer l'action principale directement sous le curseur.
+      - **Animation personnalisée :** Applique une transition fluide et instantanée lors de l'ouverture du menu contextuel pour un affichage plus réactif.
+  
+  - id: dio_Scr
+    title: Barre de défilement
+    icon: /img/dio/settings/scrollbar.png
+    detail_img: 
+    description: |
+      Modifier le style de la barre de défilement (Non disponible sur Firefox)
+      <br><table id="scrollbar" width="90%" class="radiobutton horizontal rbtn_visibility" ><tbody><tr><td width="20%"><div class="option js-option checked green" id="dio_aaa"><div class="pointer"></div>Bleu</div></td><td width="20%"><div class="option js-option" id="dio_bbb"><div class="pointer"></div>Rouge</div></td><td width="20%"><div class="option js-option" id="dio_ccc"><div class="pointer"></div>Vert</div></td><td width="20%"><div class="option js-option" id="dio_ddd"><div class="pointer"></div>Rose</div></td><td width="20%"><div class="option js-option" id="dio_eee"><div class="pointer"></div>Blanc</div></td></tr></tbody></table>
+    howto: Cette fonction personnalise l'apparence visuelle des barres de défilement horizontales et verticales dans l'ensemble de l'interface du jeu (compatible avec les navigateurs basés sur WebKit/Blink tels que Chrome, Opera, Edge et Safari ; non disponible sous Firefox).
+    Fonction: |
+      - **5 thèmes de couleurs au choix :** Permet d'appliquer instantanément la teinte de votre choix via les boutons radio des paramètres : **Bleu** (par défaut), **Rouge**, **Vert**, **Rose** ou **Blanc**.
+      - **Habillage complet des composants :** Personnalise l'intégralité de la barre de défilement (piste de fond translucide, curseur avec effet d'accentuation au survol) ainsi que les flèches directionnelles (haut, bas, gauche, droite) assorties au thème sélectionné.
+      - **Application dynamique :** Le changement de couleur s'applique en temps réel sur toutes les fenêtres et listes déroulantes du jeu sans nécessiter de rechargement.
+  
+  - id: dio_act
+    title: Boîte d'activité
+    icon: /img/dio/settings/boites-d-activites.90px.png
+    detail_img: 
+    description: Présentation améliorée du commerce et du recrutement (mémoire de position)
+    howto: Cette fonction améliore les listes déroulantes d'activité du jeu (commandes, recrutements, commerces et ordres de temples) en introduisant des barres de déplacement et une mémorisation de position interactive.
+    Fonction: |
+      - **Fenêtres détachables et déplaçables :** Ajoute une poignée de glissement sur les listes d'activités de la barre supérieure, vous permettant de les déplacer librement à l'écran selon vos préférences d'interface.
+      - **Mémoire de position :** Mémorise les coordonnées personnalisées où vous avez placé chaque boîte d'activité.
+      - **Boutons de réinitialisation rapide :** Intègre un bouton de fermeture/retour pour replacer ou masquer instantanément les fenêtres, avec la possibilité d'utiliser un double-clic sur les icônes de la barre d'outils pour réinitialiser leur affichage.
+      - **Optimisation des listes :** Améliore le comportement d'affichage des mouvements de troupes, des files de recrutement et des échanges commerciaux pour une meilleure fluidité ergonomique.
+  
+  - id: dio_Cic
+    title: Vue de la ville
+    icon: 
+    detail_img: 
+    description: Le mode construction de la vue de la ville est sélectionné par défaut
+    howto: Cette fonction automatise l'affichage de la vue urbaine en basculant directement sur le mode construction dès l'ouverture de la ville, vous évitant d'avoir à cliquer manuellement sur le bouton à chaque transition.
+    Fonction: |
+      - **Activation automatique du mode construction :** Détecte l'ouverture de la vue de la ville et simule instantanément un clic sur le bouton de construction si le mode n'est pas déjà actif.
+      - **Écouteur d'événements de mise en page :** S'abonne aux événements de l'interface de Grepolis (compatible avec les différentes versions du jeu) pour réappliquer le mode construction de manière fluide lors des changements de vue.
+      - **Gain de temps au quotidien :** Permet d'enchaîner la gestion, la construction et l'amélioration de vos bâtiments de manière beaucoup plus fluide et rapide.
+
+# 
+- category: "Attaque"
+  items:
+  - id: dio_way
+    title: Vitesse des troupes
+    icon: /img/dio/settings/troop-speed.png
+    detail_img: 
+    description: Rajoutes le temps de trajet avec le bonus accélération
+    howto: Cette fonction enrichit la fenêtre d'envoi d'attaques et de soutien en affiquant dynamiquement des informations de temps additionnelles, notamment le temps de trajet avec bonus d'accélération et le calcul spécifique lié aux pouvoirs divins.
+    Fonction: |
+      - **Temps de trajet accéléré :** Calcule et affiche en temps réel la durée et l'heure d'arrivée estimée des troupes en prenant en compte les bonus d'accélération de vitesse (ainsi que l'impact du niveau du héros Atalante si celui-ci est inclus dans l'expédition).
+      - **Gestion du pouvoir d'Hadès (Cape d'invisibilité) :** Pour les fenêtres d'attaque, un calcul spécifique indique également la durée et l'heure d'arrivée réduites / impactées par l'utilisation du sort d'invisibilité d'Hadès.
+      - **Mise à jour en temps réel :** Le script surveille les modifications de sélection de troupes et de héros pour actualiser instantanément les compteurs de durée et les horaires d'arrivée.
+  
+  - id: dio_cnt
+    title: Compteur conquête
+    icon: /img/dio/settings/conquered-counter.png
+    detail_img: 
+    description: |
+      Comptabilise le nombre d'attaque et de soutien dans la fenêtre de conquête
+      <br><img src="/img/dio/settings/conquests.png" style="border: 2px solid rgb(158, 133, 78); max-height:none; max-width:400px;">
+    howto: Cette fonction améliore l'interface de la fenêtre de conquête et de révolte en y ajoutant un compteur global et instantané des mouvements de troupes en cours (attaques et soutiens).
+    Fonction: |
+      - **Comptage automatique des mouvements :** Analyse en temps réel la liste des déplacements dans la fenêtre dédiée pour dénombrer d'un côté les soutiens et de l'autre les attaques (qu'elles soient terrestres, navales ou de prise de contrôle).
+      - **Affichage visuel épuré :** Intègre un compteur compact au centre de la fenêtre, accompagné des icônes de défense et d'attaque officielles du jeu pour une lecture immédiate de la situation.
+      - **Optimisation de l'interface :** Ajuste également la mise en page des mouvements de troupes pour rendre l'affichage plus condensé et lisible lors d'opérations de conquête d'envergure.
+  
+  - id: dio_Sel
+    title: Rajouter (Sans surcharge / Effacer)
+    icon: /img/dio/settings/sans-surcharge.png
+    detail_img: 
+    description: Amélioration de nouveaux outils sur la fenêtre d'attaque et de support. Fonction Quack
+    howto: Cette fonction (fonction Quack) ajoute de nouveaux boutons d'assistance ergonomiques directement dans la fenêtre d'envoi d'attaques et de soutien pour faciliter la sélection ou la réinitialisation rapide des troupes.
+    Fonction: |
+      - **Option "Sans surcharge" :** Permet de répartir et de sélectionner automatiquement les unités terrestres de manière à optimiser précisément la capacité de transport disponible (basée sur les transports légers, lourds et les recherches de cale de chargement), évitant ainsi le gaspillage ou la surcharge inutile des navires.
+      - **Option "Effacer" :** Ajoute un raccourci de suppression globale pour vider instantanément tous les champs de saisie des troupes en un seul clic.
+      - **Optimisation de l'interface :** Réorganise les éléments de sélection pour intégrer proprement ces nouveaux outils aux côtés des boutons natifs du jeu.
+
+# 
+- category: "Divers"
+  items:
+  - id: dio_scr
+    title: Molette de la souris
+    icon: /img/dio/settings/mousewheel-zoom.png
+    detail_img: 
+    description: Avec la molette de la souris vous pouvez changer les vues
+    howto: Cette fonction permet de naviguer rapidement entre les différentes vues du jeu (vue de la ville, vue de l'île et carte stratégique) simplement à l'aide de la molette de votre souris, tout en ajoutant un raccourci direct vers l'Agora.
+    Fonction: |
+      - **Navigation fluide par défilement :** Faire défiler la molette de la souris vers le haut ou vers le bas bascule automatiquement d'une vue à l'autre de manière fluide (Vue de la ville / Vue de l'île / Carte stratégique).
+      - **Raccourci vers l'Agora :** Ajoute une zone cliquable au niveau du conteneur des points de combat pour ouvrir instantanément la fenêtre de l'Agora d'un simple clic.
+      - **Prévention du défilement parasite :** Intercepte les événements de la molette sur les zones de vue principales pour éviter les zooms ou défilements non désirés de la page web du navigateur.
+  
+  - id: dio_BBt
+    title: Bouton BBcode Infos joueur
+    icon: /img/dio/settings/bbcode-button.png
+    detail_img: 
+    description: Ajout d'un bouton BBcode (joueur et alliance)
+    howto: Cette fonction ajoute des boutons de génération de BBCode directement dans les fenêtres d'informations des joueurs et des alliances, facilitant le partage de profils et de liens diplomatiques.
+    Fonction: |
+      - **Boutons BBCode dédiés :** Intègre des icônes cliquables aux côtés des noms de joueurs (`[player]...[/player]`) et d'alliances (`[ally]...[/ally]`) dans les fenêtres d'aperçu et d'information.
+      - **Champ de saisie et copie rapide :** Un clic sur le bouton affiche un champ contenant le BBCode mis en forme et active un bouton de copie vers le presse-papier en un seul clic.
+      - **Sélection automatique :** Le texte du BBCode est automatiquement sélectionné au focus ou au clic pour simplifier les manipulations manuelles si nécessaire.
+
+  - id: dio_BBl
+    title: BBcode List
+    icon: /img/dio/settings/BBcode_List.png
+    detail_img: 
+    description: Génère une liste en BB-code, idéale pour afficher les membres d'une alliance ou les villes d'un joueur
+    howto: Cette fonction génère automatiquement des listes complètes au format BBCode (tableaux structurés) pour exporter facilement des données stratégiques directement depuis les fenêtres d'information du jeu.
+    Fonction: |
+      - **Exportation multiple et ciblée :** Permet de générer des listes au format BBCode pour trois types de vues différentes :
+        - *Villes d'un joueur* : Liste toutes les cités d'un joueur avec leurs liens, points et mers d'appartenance.
+        - *Membres d'une alliance* : Répertorie les membres d'une alliance avec leurs scores et le nombre de villes possédées.
+        - *Informations d'une île* : Recense les villes présentes sur une île avec leurs propriétaires et alliances respectives.
+      - **Découpage automatique par tranches de 60 éléments :** Divise intelligemment les listes trop longues en plusieurs blocs pour respecter les limites de caractères et de balises du jeu et du forum.
+      - **Copie rapide intégrée :** Chaque bloc de texte dispose de son propre bouton de copie dédiée pour un transfert immédiat dans le presse-papier.
+
+  - id: dio_Amm
+    title: Message de groupe (alliance)
+    icon: /img/dio/settings/Message_de_groupe.png
+    detail_img: 
+    description: Ajoute un bouton sur le profil de l'alliance pour faciliter l'envoi de messages groupés
+    howto: Cette fonction ajoute un bouton de messagerie groupée directement sur le profil de l'alliance, vous permettant de contacter l'ensemble de ses membres en un seul clic.
+    Fonction: |
+      - **Bouton d'envoi groupé dédié :** Intègre une icône officielle de message de masse dans l'en-tête de la liste des membres ou du profil de l'alliance.
+      - **Extraction automatique des destinataires :** Parcourt la liste des membres actifs pour récupérer automatiquement tous leurs pseudonymes et les injecter dans un nouveau message collectif.
+      - **Ouverture instantanée de la messagerie :** Ouvre directement la fenêtre de rédaction de message du jeu pré-remplie avec l'ensemble des destinataires séparés par des points-virgules, facilitant grandement la communication diplomatique ou militaire.
+  
+  - id: dio_Rew
+    title: Récompenses journalières
+    icon: 
+    detail_img: 
+    description: Minimise la fenêtre de récompense quotidienne au démarrage
+    howto: Cette fonction réduit automatiquement la fenêtre des récompenses quotidiennes dès votre connexion au jeu, afin de dégager immédiatement la vue sur votre interface sans avoir à la fermer manuellement.
+    Fonction: |
+      - **Minimisation automatique au démarrage :** Surveille l'apparition de la fenêtre de connexion quotidienne lors du chargement initial du jeu et simule un clic sur son bouton de réduction.
+      - **Accès préservé :** La fenêtre n'est pas fermée mais simplement réduite dans la barre des fenêtres minimisées en bas de l'écran, vous permettant de récupérer votre bonus journalier quand vous le souhaitez.
+      - **Exécution légère et optimisée :** Utilise un observateur DOM qui se désactive automatiquement dès que la fenêtre a été réduite (ou après 5 secondes) afin de n'avoir aucun impact sur les performances du navigateur.
+  
+  - id: dio_Wei
+    title: Masquer la fenêtre de fin de monde
+    icon: 
+    detail_img: 
+    description: En cochant l'option vous ne verrez plus la fenêtre de fin de monde
+    howto: Cette fonction masque définitivement la bannière ou fenêtre d'information annonçant la fin du monde (compte à rebours de fermeture du serveur), vous permettant de libérer de l'espace sur votre écran et de profiter d'une interface épurée.
+    Fonction: |
+      - **Masquage immédiat de l'alerte de fin de monde :** Injecte une règle CSS dédiée (`#world_end_info { display: none; }`) qui fait disparaître l'encart d'avertissement de fermeture du monde de votre écran.
+      - **Gain d'espace visuel :** Évite que cette notification persistante n'encombre votre vue de la carte ou de la ville durant les derniers jours d'un serveur.
+      - **Réversible à tout moment :** Il suffit de décocher l'option dans les paramètres pour faire réapparaître instantanément le compteur de fin de monde si vous souhaitez vérifier le temps restant.
+  
+  - id: dio_wwc
+    title: Merveille du monde
+    icon: /img/dio/settings/temple-d-artemiss.gif
+    detail_img: 
+    description: |
+      Compteur de ressource et calcul d'envoi + bouton précédent et suivant sur les merveilles finies
+      <br><img src="/img/dio/settings/merveille-du-monde.png" alt="share_calculator" style="border: 2px solid rgb(158, 133, 78); max-height:none; max-width:none;">
+    howto: Cette fonction améliore considérablement l'interface de gestion des Merveilles du Monde en y intégrant un calculateur de ressources, un outil de ratio de contribution et une navigation fluidifiée entre les monuments.
+    Fonction: |
+      - **Calculateur de partage et de ressources :** Évalue et affiche le ratio de contribution des joueurs par rapport aux points de l'alliance, tout en calculant précisément les quantités de ressources stockées et nécessaires pour les niveaux suivants.
+      - **Optimisation de la mise en page :** Réorganise les éléments de l'interface des merveilles pour rendre les informations de progression et de commerce beaucoup plus lisibles.
+      - **Navigation améliorée sur les merveilles finies :** Ajoute les boutons de défilement « Précédent » et « Suivant » manquants sur les pages des merveilles du monde déjà achevées, permettant de passer de l'une à l'autre sans repasser par la liste générale.
+
+# 
+- category: "Premium"
+  items:
+  - id: dio_Cul
+    title: Aperçu de culture (Administrateur)
+    icon: /img/dio/settings/culture.png
+    detail_img: 
+    description: Ajouter un compteur pour les fêtes dans la vue de la culture. Fonction Quack
+    howto: Cette fonction (fonction Quack) enrichit l'aperçu de la culture (réservé aux comptes Administrateur) en y ajoutant des compteurs dynamiques en temps réel et des boutons de filtrage rapide par type de fête.
+    Fonction: |
+      - **Compteurs de célébrations disponibles :** Affiche des badges distincts pour chaque type de fête (fêtes urbaines/city festivals, jeux olympiques, marches triomphales et pièces de théâtre) indiquant directement le nombre de fois que vous pouvez les lancer.
+      - **Calcul automatique des marches et de l'or :** Évalue précisément les marches triomphales réalisables grâce à vos points de combat excédentaires et ajuste les jeux olympiques selon vos réserves d'or disponibles.
+      - **Filtres de visibilité instantanés :** Chaque bouton de compteur sert également de filtre interactif. En cliquant dessus, vous pouvez masquer ou afficher en un clic les villes selon qu'elles peuvent ou non lancer la célébration ciblée.
+      - **Actualisation automatique :** Un rafraîchissement périodique en arrière-plan maintient les compteurs à jour à mesure que vous progressez dans le jeu.
+  
+  - id: dio_Cup
+    title: Avancement de la culture (Administrateur)
+    icon: /img/dio/settings/advancement-of-culture.png
+    detail_img: 
+    description: Modification de la présentation de la barre de progression et ajout d'une barre de progression pour les cultures. Fonction d'Akiway
+    howto: Cette fonction (développée à l'origine par Akiway) améliore l'affichage de la barre de progression des points de culture dans l'Agora ainsi que dans l'aperçu de la culture (Administrateur), en la rendant beaucoup plus précise et informative.
+    Fonction: |
+      - **Progression réelle du niveau actuel :** Contrairement à la barre par défaut du jeu qui affiche la progression depuis le niveau 1, le script recalcule le pourcentage exact nécessaire uniquement pour franchir le niveau de culture en cours.
+      - **Visualisation des points en cours :** Ajoute une seconde barre de progression distincte (de couleur différente) directement à la suite de vos points acquis pour représenter visuellement les points de culture actuellement en production (festivals, marches triomphales, pièces de théâtre, Jeux Olympiques).
+      - **Double intégration :** La nouvelle jauge remplace automatiquement la barre standard à la fois dans l'onglet **Culture** de l'Agora et dans l'**Aperçu de culture** de l'Administrateur, vous permettant de voir en un coup d'œil si vos célébrations en cours suffiront à débloquer un nouveau slot de ville.
+  
+  - id: dio_Cuo
+    title: Points de Culture (Administrateur)
+    icon: /img/dio/settings/culturepoints.png
+    detail_img: 
+    description: Ajoutez un compteur pour les points de culture. Fonction Quack
+    howto: Cette fonction (fonction Quack) enrichit l'Agora ainsi que l'aperçu de la culture de l'Administrateur en ajoutant des compteurs prédictifs et un compte à rebours précis pour le déblocage de vos prochains emplacements de ville.
+    Fonction: |
+      - **Calcul des points de culture manquants ou excédentaires :** Additionne automatiquement vos points de culture actuels et ceux générés par les festivités en cours (festivals, marches triomphales, pièces de théâtre, Jeux Olympiques) pour afficher le solde restant avant le prochain niveau (`[-X]`) ou le surplus déjà acquis (`+X` en doré).
+      - **Compte à rebours dynamique (Administrateur) :** Dans l'aperçu de la culture, lorsque les festivités en cours suffisent à atteindre le palier supérieur, affiche un minuteur en temps réel indiquant l'heure exacte à laquelle le prochain niveau de culture sera débloqué.
+      - **Suivi des points de combat :** Affiche également le nombre de points de combat manquants (`[-X]`) pour pouvoir lancer la prochaine marche triomphale.
+      - **Actualisation automatique :** Les données et compteurs se mettent à jour périodiquement et automatiquement en arrière-plan sans nécessiter de rechargement de la fenêtre.
+
+  - id: dio_Hio
+    title: Aperçu des grottes (Administrateur)
+    icon: /img/dio/settings/caves.jpg
+    detail_img: 
+    description: Permettre le tri des villes. Fonction Quack
+    howto: Cette fonction améliore l'aperçu des grottes (réservé aux comptes Administrateur) en automatisant la gestion et le stockage de l'argent d'argent (argent de la mine) dans vos villes.
+    Fonction: |
+      - **Gestion automatique du stockage :** Le script analyse en temps réel les réserves d'argent disponibles dans vos villes via l'aperçu des grottes.
+      - **Seuil de 15 000 pièces :** Dès que le stock d'argent dans une ville dépasse 15 000 pièces, le système calcule automatiquement l'excédent (en conservant ou déduisant ce seuil) et remplit les champs de saisie des grottes à votre place.
+  
+  - id: dio_Rct
+    title: Commerce -> Compteur de ressources (Administrateur)
+    icon: /img/dio/settings/resource-counter.png
+    detail_img: 
+    description: Un compteur de toutes les ressources de votre ville
+    howto: Cette fonction ajoute un compteur de ressources cumulées en haut de l'aperçu du commerce de l'Administrateur, vous offrant une vue d'ensemble instantanée des stocks totaux disponibles dans vos villes.
+    Fonction: |
+      - **Somme totale en temps réel :** Calcule et additionne automatiquement les quantités de bois, de pierre et de pièces d'argent présentes dans l'ensemble de vos cités listées.
+      - **Intégration élégante :** S'insère discrètement dans la barre de recherche et d'options de la fenêtre d'aperçu du commerce avec les icônes de ressources officielles du jeu.
+      - **Gestion logistique facilitée :** Permet d'évaluer en un clin d'œil vos réserves globales avant d'effectuer des transferts de marchandises ou de financer de grands projets.
+  
+  - id: dio_Ish
+    title: L'aperçu des villages de paysans (Capitaine)
+    icon: /img/dio/settings/overview-of-peasant-villages.jpg
+    detail_img: 
+    description: Masquer automatiquement la ville. Fonction Quack
+    howto: Cette fonction (fonction Quack) améliore l'aperçu des villages de paysans (accessible via le Capitaine) en optimisant l'organisation des îles et en masquant automatiquement les villes ou les éléments superflus pour fluidifier la collecte des ressources.
+    Fonction: |
+      - **Masquage automatique et repli des listes :** Permet de masquer ou d'afficher d'un clic les listes de villes associées à chaque île pour réduire le défilement et se concentrer uniquement sur les îles actives.
+      - **Sélection et mémorisation du pillage :** Mémorise et réapplique rapidement vos options de temps de pillage favorites lors de vos collectes en série.
+      - **Navigation fluide entre les cités :** Optimise le défilement automatique vers la ville active suivante ou précédente lors de la gestion des tributs de paysans.
+  
+  - id: dio_Cuc
+    title: Filtrage de l'aperçu de culture (administrateur)
+    icon: /img/dio/settings/culture-filtering.png
+    detail_img: 
+    description: Permettre le tri des villes
+    howto: Cette fonction enrichit l'aperçu de la culture (réservé aux comptes Administrateur) en y ajoutant des outils de tri avancés, un filtre textuel par nom de ville (avec suggestions automatiques) et un sélecteur de date/heure interactif.
+    Fonction: |
+      - **Sélecteur de critères de tri :** Permet de trier instantanément les villes selon leur nom ou en fonction des horaires/délais de fin des festivités/marches.
+      - **Filtres conditionnels et opérateurs :** Associez un opérateur de comparaison (`>` ou `<`) pour affiner l'affichage des villes selon vos critères temporels ou numériques.
+      - **Sélecteur temporel intégré :** Un sélecteur de date et d'heure permet de filtrer précisément les villes en fonction des échéances de culture.
+      - **Inversion du tri :** Un bouton dédié permet d'alterner rapidement entre un ordre de tri ascendant et descendant.
+      - **Persistance et réactualisation automatique :** Les préférences d'affichage sont sauvegardées et le script se synchronise automatiquement lorsque vous lancez de nouvelles fêtes ou célébrations dans vos villes.
+  
+  - id: dio_Buc
+    title: Filtrage de l'aperçu des bâtiments (administrateur)
+    icon: /img/dio/settings/building-filtering.png
+    detail_img: /img/update/Capture-d-ecran-2026-01-29-211136.png
+    description: Permettre le tri des villes
+    howto: Cette fonction transforme radicalement l'aperçu des bâtiments en y ajoutant des outils de tri avancés, de filtrage numérique et de recherche par nom de ville directement intégrés dans l'interface du jeu.
+    Fonction: |
+      - **Sélecteur de tri dynamique :** Permet de choisir instantanément le critère de tri (par niveau de bâtiment, par ressources, par points de ville ou par nom).
+      - **Filtres numériques et opérateurs :** Associez un opérateur de comparaison (`>`, `=`, `<`) et une valeur numérique pour filtrer dynamiquement vos villes selon le niveau de vos bâtiments ou vos stocks de ressources.
+      - **Recherche intelligente :** Tapez directement le nom d'une ville (avec un système de suggestions automatiques) pour isoler instantanément ses informations dans le tableau.
+      - **Inversion du tri :** Un bouton dédié permet d'alterner rapidement entre un tri ascendant et descendant pour une meilleure lisibilité.
+      - **Persistance des données :** Le script mémorise vos choix de tri et d'affichage pour conserver vos préférences d'une session à l'autre.
+
+# 
+- category: "Quack"
+  items:
+  - id: dio_Mse
+    title: BB-Code messages
+    icon: /img/dio/settings/bb-code-messages.png
+    detail_img: 
+    description: Convertir les message en BB-Code. Fonction Quack
+    howto: Cette fonction (fonction Quack) permet d'exporter le contenu complet des messages reçus directement au format BBCode structuré, facilitant leur partage sur le forum de l'alliance ou dans d'autres courriers.
+    Fonction: |
+      - **Bouton d'exportation dédié :** Ajoute un bouton « BBCode messages » directement dans l'en-tête de la liste ou de la fenêtre de messagerie pour lancer la conversion instantanément.
+      - **Traduction et mise en forme intelligente :** Convertit automatiquement la mise en forme du message (gras, italique, citations, spoilers, rapports publiés, villes et joueurs) en balises BBCode compatibles avec le jeu.
+      - **Copie rapide et aide contextuelle :** Ouvre une fenêtre dédiée affichant le texte converti prêt à être copié dans le presse-papier en un clic, avec un accès direct au Wiki explicatif.
+
+  - id: dio_Hot
+    title: Raccourcis clavier pour Windows
+    icon: /img/dio/settings/hotkeys.png
+    detail_img: /img/update/Capture-d-ecran-2024-10-26-181527.png
+    description: Ça change votre vie
+    howto: Cette fonction intègre un système complet et personnalisable de raccourcis clavier pour naviguer, ouvrir les fenêtres et gérer vos actions en un temps record dans Grepolis.
+    Fonction: |
+      - **Interface de configuration dédiée :** Accessible via un bouton sur la barre d'activités, elle permet de visualiser, modifier ou réinitialiser d'un clic l'ensemble des raccourcis clavier associés aux différentes fonctionnalités (navigation de ville, menus principaux, aperçus Administrateur et Capitaine, bâtiments).
+      - **Personnalisation intuitive :** Un simple clic sur l'icône d'édition associée à une action permet d'assigner dynamiquement la touche de votre choix par simple pression sur le clavier.
+      - **Gestion de la casse (Sensibilité) :** Permet d'activer ou de désactiver la prise en compte des majuscules/minuscules pour les raccourcis configurés.
+      - **Aperçu contextuel rapide :** Un survol de l'icône principale affiche la liste complète des raccourcis actifs classés par catégorie.
+      ![raccourci (HK)](/img/update/Capture-d-ecran-2024-10-26-184154.png)
+  
+  - id: dio_Isl
+    title: Visualisation de l'île
+    icon: 
+    detail_img: 
+    description: Agrandir la hauteur de la liste des villes et des villages
+    howto: Cette fonction optimise l'ergonomie de la fenêtre d'information de l'île en agrandissant la surface d'affichage des listes et en intégrant un raccourci de messagerie groupée pour les voisins d'île.
+    Fonction: |
+      - **Agrandissement des listes :** Augmente la hauteur de la liste des villes de joueurs et de celle des villages de paysans, permettant de visualiser beaucoup plus d'entrées simultanément sans avoir à faire défiler.
+      - **Messagerie groupée par île :** Ajoute un bouton dédié dans les contrôles de l'île pour envoyer en un clic un message collectif à tous les joueurs présents sur l'île (en vous excluant automatiquement ainsi que les emplacements vides ou villes fantômes).
+      - **Réajustement de la mise en page :** Repositionne harmonieusement les blocs centraux, les boutons d'aperçu des villages de paysans ainsi que les champs de destinataires et d'objet dans la fenêtre de message.
+  
+  - id: dio_Hid
+    title: Grotte
+    icon: 
+    detail_img: 
+    description: Entrer l'argent au-dessus de 15.000 automatiquement dans le champ de saisie. Fonction Quack
+    howto: Cette fonction (fonction Quack) automatise le remplissage des champs de saisie de pièces d'argent dans la grotte et dans l'aperçu de l'Administrateur, en conservant systématiquement un seuil de sécurité de 15 000 pièces.
+    Fonction: |
+      - **Gestion automatique du stockage d'argent :** Détecte si le stock de pièces d'argent de la ville dépasse 15 000 et calcule automatiquement le surplus disponible pour remplir instantanément le champ de stockage ou d'espionnage.
+      - **Sécurité des ressources :** Garantit qu'un solde minimum de 15 000 pièces est toujours préservé dans vos grottes pour assurer vos défenses contre l'espionnage en-dessous de ce palier.
+  
+  - id: dio_Cib
+    title: Bouton vue sur la ville
+    icon: 
+    detail_img: 
+    description: Ajouter un bouton pour ouvrir la vue sur la ville au menu de côté sur Grepolis. Fonction Quack
+    howto: Cette fonction (fonction Quack) ajoute un bouton de bascule rapide tout en haut du menu latéral gauche de Grepolis pour alterner en un seul clic entre la vue de la ville et la vue de l'île.
+    Fonction: |
+      - **Intégration directe dans le menu principal :** Ajoute une nouvelle entrée dédiée en tête du menu latéral (juste au-dessus des messages), ajustant automatiquement la hauteur et l'alignement du menu pour une intégration native.
+      - **Bouton intelligent et contextuel :** L'icône et le libellé du bouton s'adaptent dynamiquement en temps réel selon votre vue actuelle (affiche *« Vue de la ville »* lorsque vous êtes sur l'île ou la carte stratégique, et *« Vue de l'île »* lorsque vous êtes déjà dans votre cité).
+      - **Compatibilité multi-scripts :** S'adapte automatiquement si d'autres extensions (comme GRCRT) ajoutent également des boutons dans le menu latéral afin d'éviter tout conflit d'affichage.
+  
+  - id: dio_Ciw
+    title: Vue de la ville
+    icon: 
+    detail_img: 
+    description: Afficher la ville dans une fenêtre. Fonction Quack
+    howto: Cette fonction (fonction Quack) permet d'afficher la vue de la ville dans une fenêtre indépendante et redimensionnable au lieu de l'ouvrir en plein écran, vous permettant de continuer à observer la carte ou d'autres interfaces en arrière-plan.
+    Fonction: |
+      - **Mode fenêtré pour la cité :** Encapsule entièrement la vue de la ville et sa file d'attente de construction dans une fenêtre dédiée du gestionnaire de fenêtres du jeu.
+      - **Gestion dynamique de la fermeture :** Lorsque vous fermez ou réduisez la fenêtre de la ville, le script bascule automatiquement l'affichage vers la vue de l'île ou la carte stratégique selon votre dernière position active.
+      - **Multitâche facilité :** Permet de garder un œil sur l'intérieur de votre cité tout en interagissant avec le reste de l'interface et des menus du jeu.
+
+# 
+- category: "GRCT"
+  items:
+  - id: dio_Idl
+    title: Joueur inactif
+    icon: /img/dio/settings/Joueur_inactif.png
+    detail_img: 
+    description: Afficher les joueurs inactifs. Powered by GREPODATA
+    howto: Cette fonction permet d'identifier et d'afficher les joueurs inactifs sur la carte et dans les listes du jeu en exploitant les données externes de GREPODATA.
+    Fonction: |
+      - **Synchronisation avec GREPODATA :** Interroge régulièrement (environ toutes les heures) l'API officielle de GrepoData pour récupérer les statistiques d'inactivité de chaque monde.
+      - **Suivi et conversion du temps d'inactivité :** Traite et stocke les données par joueur (converties en jours) au sein de l'objet global pour alimenter les outils d'analyse et de repérage stratégique.
+    add: '<br><br><div style="font-weight: bold;">Les fonctions suivantes sont non compatibles avec GRCT</div>'
+
+  - id: dio_Onb
+    title: Numéro d'océan
+    icon: /img/dio/settings/Num%C3%A9ro-d-ocean.png
+    detail_img: 
+    description: Intègre les numéros d'océan à la vue île, améliorant la navigation.
+    howto: |
+      `La fonctions est non compatibles avec GRCT`<br>
+      Cette fonction affiche en filigrane les délimitations et les numéros des mers (océans de 00 à 99) directement sur la vue de l'île, vous permettant de vous repérer instantanément sans avoir à consulter la carte stratégique.
+    Fonction: |
+      - **Grille complète des 100 mers :** Superpose un quadrillage discret (opacité réduite à 10 % et bordures blanches légères) couvrant l'intégralité de la carte du monde (`12800 × 12800 px` par mer) avec l'affichage visuel du numéro correspondant.
+      - **Repérage géographique immédiat :** Facilite l'identification des frontières entre mers lors des déplacements sur la carte ou de la planification d'opérations à cheval sur plusieurs secteurs.
+      - **Gestion automatique des conflits :** Détecte si l'extension GRCRT est déjà active sur la page et se désactive automatiquement le cas échéant afin d'éviter la superposition en double des numéros de mer.
+
+  - id: dio_Saw
+    title: Sauvegarde des remparts
+    icon: /img/dio/settings/Sauvegarde-des-remparts.png
+    detail_img: 
+    description: Permet de sauvegarder les troupes dans les remparts
+    howto:  |
+      `La fonctions est non compatibles avec GRCT`<br>
+      Cette fonction permet de suivre l'évolution des troupes positionnées sur les remparts de la ville en comparant différents états enregistrés au fil du temps.
+    Fonction: |
+      - **Sauvegarde d'états multiples :** Permet d'enregistrer jusqu'à 10 états différents des troupes du mur d'une simple pression sur le bouton de sauvegarde, avec horodatage précis.
+      - **Analyse comparative des pertes :** Offre deux menus déroulants pour comparer l'état actuel (via le « Mode Auto ») ou confronter deux sauvegardes entre elles, affichant en temps réel les différences d'effectifs pour chaque type d'unité.
+      - **Gestion et nettoyage :** Intègre un bouton de suppression pour effacer proprement les sauvegardes obsolètes et se désactive automatiquement en cas de détection du script GRCRT pour éviter tout conflit.
+
+  - id: dio_Att
+    title: Alarme d'attaque
+    icon: /img/dio/settings/Alarme-d-attaque.png
+    detail_img: 
+    description: Recevez des avertissements instantanés lorsque vous êtes attaqué, renforçant votre sécurité
+    howto:  |
+      `La fonctions est non compatibles avec GRCT`<br>
+      Cette fonction déclenche une alarme sonore personnalisable dès qu'une attaque entrante est détectée, augmentant considérablement réactivité et sécurité face aux offensives ennemies.
+    Fonction: |
+      - **Détection et alerte en temps réel :** S'abonne aux événements d'attaque du jeu pour déclencher une lecture sonore en boucle dès l'apparition d'une nouvelle offensive.
+      - **Actualisation agressive des notifications :** Réduit l'intervalle de vérification des notifications du jeu de 5 minutes à seulement 10 secondes pour s'assurer qu'aucune attaque ne passe inaperçue.
+      - **Contrôle et sourdine :** Intègre un bouton de désactivation rapide pour couper l'alarme en un clic. tout en gérant les conflits avec des scripts tiers comme GRCRT.
+    #- **Personnalisation et contrôle du son :** Permet d'associer un fichier audio distant via une URL sécurisée (`.mp3` en HTTPS), d'ajuster le volume sonore et d'éteindre l'alarme d'un simple clic sur le bouton de sourdine tout en gérant les conflits avec des scripts tiers comme GRCRT.
+
+  - id: dio_Com
+    title: Coloration des messages
+    icon: 
+    detail_img: 
+    description: Applique une couleur aux messages selon leur origine (alliance, ennemi, pacte).
+    howto:  |
+      `La fonctions est non compatibles avec GRCT`<br>
+      Cette fonction analyse en temps réel les relations diplomatiques de votre alliance (pactes, guerres) ainsi que vos préférences de couleurs personnalisées pour colorer l'arrière-plan des messages dans votre boîte de réception.
+    Fonction: |
+      - **Identification diplomatique dynamique :** Parcourt les collections de pactes de l'alliance pour classer chaque expéditeur selon son affiliation (propre alliance, pacte, ennemi ou neutre).
+      - **Dégradé de couleur contextuel :** Applique un arrière-plan en dégradé subtil basé sur la couleur associée au joueur ou à son alliance pour repérer d'un coup d'œil la nature d'un message.
+      - **Compatibilité et optimisation :** Vérifie si l'option de coloration des messages est gérée par des scripts tiers afin d'éviter les conflits d'affichage dans les listes et les vues détaillées.
+
+#
