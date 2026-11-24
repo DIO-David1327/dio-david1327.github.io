@@ -4,6 +4,7 @@ layout: page
 role: FAQ
 sous-role: Pages
 title: "FAQ"
+description: "Frequently asked questions about DIO-TOOLS-David1327."
 permalink: /en/pages/faq.html
 cover_image: ""
 categories: menu
@@ -12,7 +13,7 @@ published: true
 
 <!-- Banner -->
 <!-- Note: The "styleN" class below should match that of the header element. -->
-<section id="banner" class="style2">
+<section id="banner" class="style1">
 	<div class="inner" style="width: auto;">
 		<span class="image">
 			<img src="/img/site/pic07.jpg" alt="" />

@@ -4,6 +4,7 @@ layout: page
 role: FAQ
 sous-role: Pages
 title: "FAQ"
+description: "Questions fréquemment posées concernant DIO-TOOLS-David1327."
 permalink: /fr/pages/faq.html
 cover_image: ""
 categories: menu
@@ -11,16 +12,16 @@ published: true
 ---
 <!-- Banner -->
 <!-- Note: The "styleN" class below should match that of the header element. -->
-<section id="banner" class="style2">
+<section id="banner" class="style1">
 	<div class="inner" style="width: auto;">
 		<span class="image">
 			<img src="/img/site/pic07.jpg" alt="" />
 		</span>
 		<header class="major">
-			<h1>Fonctionnalités de DIO-TOOLS-David1327</h1>
+			<h1>DIO-TOOLS-David1327 FAQ</h1>
 		</header>
 		<div class="content">
-			<p>Vous trouverez ici la description détaillée des fonctions du DIO-TOOLS-David1327.</p>
+			<p>Vous trouverez ici des réponses aux questions fréquemment posées concernant DIO-TOOLS-David1327.</p>
 		</div>
 	</div>
 </section>
