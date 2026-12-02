@@ -6,6 +6,7 @@ role: Features
 title: "Fonctionnalités"
 description: "Vous trouverez les description détaillée des fonctions du script DIO-TOOLS-David1327."
 permalink: /fr/pages/features/
+redirect_from: /fr/pages/Features/
 ---
 
 <!-- Banner -->

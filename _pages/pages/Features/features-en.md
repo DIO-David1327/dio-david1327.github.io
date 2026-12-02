@@ -6,6 +6,7 @@ role: Features
 title: "Features"
 description: "You will find detailed descriptions of the features of the DIO-TOOLS-David1327 script."
 permalink: /en/pages/features/
+redirect_from: /en/pages/Features/
 ---
 
 <!-- Banner -->
