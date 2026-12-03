@@ -25,6 +25,10 @@ theme: minima
 plugins:
   - jekyll-feed
   - jekyll-sitemap
+  - jekyll-redirect-from
+
+whitelist:
+  - jekyll-redirect-from
 
 feed:
   filter:
@@ -73,3 +77,4 @@ google_analytics : G-ECSDN9C8VM
 google_adsense : pub-0383259072647891
 
 permalink: /:categories/:title.html
+
